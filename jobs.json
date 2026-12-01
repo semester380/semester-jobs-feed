@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "comensura:5311411",
+    "source": "comensura",
+    "source_ref": "5311411",
+    "source_revision": null,
+    "job_id": "5311411",
+    "job_title": "(scas) Support Worker (Social Care Unqualified)",
+    "client": null,
+    "procurer": null,
+    "working_address": "51 Fulwell Road, Roker, Sunderland, Tyne and Wear, SR6 9QW",
+    "city": "Sunderland",
+    "postcode": "SR6 9QW",
+    "start_date": "2026-12-02",
+    "end_date": "2027-05-01",
+    "pay_from": "17.00",
+    "pay_to": "17.00",
+    "pay_type": "per hour",
+    "ir35": null,
+    "ir35_note": null,
+    "description": "Please see attached advert.\nThis post is exempt under Schedule 9, Part 1 of the Equality Act 2010. Due to the nature of the role and the needs of the customers receiving support, applications can only be accepted from female candidates",
+    "raw_portal_description": "Please see attached advert.\nThis post is exempt under Schedule 9, Part 1 of the Equality Act 2010. Due to the nature of the role and the needs of the customers receiving support, applications can only be accepted from female candidates",
+    "description_origin": "portal",
+    "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
+    "accepted_at": "2026-12-01T11:55:01.791Z",
+    "scraped_at": "2026-12-01T11:55:01.791Z",
+    "attachments": [
+      {
+        "filename": "Agency Advert - Support Worker - Day Services - FCRC.docx",
+        "url": "https://uk.comensura.net/cnet5/Suppliers/Api/Files/Orders/5311411/File/228597",
+        "localPath": "/Users/robarnold/harvester/data/attachments/comensura-5311411/228597-c23cdf970fcdb034076123a54ad7647c717e0a7732b2b767a95a17a59d4f306c.source",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/octet-stream",
+        "declaredMimeType": "application/octet-stream",
+        "detectedMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "c23cdf970fcdb034076123a54ad7647c717e0a7732b2b767a95a17a59d4f306c",
+        "contentBytes": 56996,
+        "contentTypeAgreement": "generic-compatible",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-01T11:55:02.190Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B 94E3 / 1",
     "source": "xms",
     "source_ref": "000B 94E3 / 1",
