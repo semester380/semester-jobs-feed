@@ -1,5 +1,63 @@
 [
   {
+    "item_id": "000B 9D2C / 1",
+    "source": "xms",
+    "source_ref": "000B 9D2C / 1",
+    "source_revision": null,
+    "job_id": "000B 9D2C / 1",
+    "job_title": "Social Worker - Children's",
+    "client": "Children, Young People and Families, City of Doncaster Council",
+    "procurer": null,
+    "working_address": "Civic Office, Waterdale, Doncaster, South Yorkshire, DN1 3BU, United Kingdom",
+    "city": "Doncaster",
+    "postcode": "DN1 3BU",
+    "start_date": "2027-01-04",
+    "end_date": "2027-05-31",
+    "pay_from": "32",
+    "pay_to": "35",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "Based at The Civic Centre for Help and protection Central 3\n\nWorking with children and families across child in need, child protection, Public Law Outline, Care Proceedings\n\nflexible working- both office/home\n\nRobust reflective case supervision every month along with monthly personal supervision\n\nAccess to wide range of training opportunities\n\nWorking within a trauma aware, relational and restorative culture focused on psychological safety",
+    "raw_portal_description": "Based at The Civic Centre for Help and protection Central 3\n\nWorking with children and families across child in need, child protection, Public Law Outline, Care Proceedings\n\nflexible working- both office/home\n\nRobust reflective case supervision every month along with monthly personal supervision\n\nAccess to wide range of training opportunities\n\nWorking within a trauma aware, relational and restorative culture focused on psychological safety",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1511452?backToItem=&initialLoad=&tab=&_xmscs=6575c734807452e6d4b997f555f932fec9c62b2dd5900399021d2510a4593e8d1b8244a8689ac5bb",
+    "accepted_at": "2026-12-02T16:25:44.761Z",
+    "scraped_at": "2026-12-02T16:25:44.761Z",
+    "attachments": [
+      {
+        "filename": "Social Worker All Services JDPS Sept 2022.doc",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/144996?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B 9D2C _ 1/Social Worker All Services JDPS Sept 2022.doc",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/msword",
+        "declaredMimeType": "application/msword",
+        "detectedMimeType": "application/msword",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "c2801a38c68fa66d66f72161760b2d0141a7cef481330000692150a623182838",
+        "contentBytes": 76288,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-02T16:25:44.825Z"
+      },
+      {
+        "filename": "DfE Recommendation Attribute.xlsx",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/144997?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B 9D2C _ 1/DfE Recommendation Attribute.xlsx",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "declaredMimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "detectedMimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "725245ecf39313cb0ecc7662b8526c403b7a2c1cef41dd7b832d5e379e444a89",
+        "contentBytes": 38932,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-02T16:25:44.869Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B 9CB4 / 1",
     "source": "xms",
     "source_ref": "000B 9CB4 / 1",
@@ -23,12 +81,12 @@
     "description_origin": "portal",
     "detail_url": "https://xms-portal.com/xms/distribution/show/1511393",
     "accepted_at": "2026-12-02T15:50:16.371Z",
-    "scraped_at": "2026-12-02T16:01:15.407Z",
+    "scraped_at": "2026-12-02T16:11:30.287Z",
     "attachments": [
       {
         "filename": "DfE Attributes 2025.xls",
         "url": "https://xms-portal.com/xms/distribution/viewAttachment/144974?attachmentClass=ItemAttachment",
-        "localPath": "/Users/robarnold/harvester/data/attachments/000B 9CB4 _ 1/DfE Attributes 2025-2.xls",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B 9CB4 _ 1/DfE Attributes 2025-3.xls",
         "downloaded": true,
         "httpContentTypeRaw": "application/vnd.ms-excel",
         "declaredMimeType": "application/vnd.ms-excel",
@@ -38,7 +96,7 @@
         "contentBytes": 67584,
         "contentTypeAgreement": "match",
         "contentProvenanceComplete": true,
-        "contentProvenanceRecordedAt": "2026-12-02T16:01:15.456Z"
+        "contentProvenanceRecordedAt": "2026-12-02T16:11:30.341Z"
       }
     ]
   },
