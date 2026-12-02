@@ -10715,8 +10715,8 @@
     "working_address": "0339S01, Lowhills Centre, Lowhills Road, Peterlee, Durham, SR8 2DW",
     "city": "Peterlee",
     "postcode": "SR8 2DW",
-    "start_date": "2026-11-02",
-    "end_date": "2027-01-24",
+    "start_date": "2026-12-07",
+    "end_date": "2027-02-21",
     "pay_from": "19.65",
     "pay_to": "19.65",
     "pay_type": "per hour",
@@ -10727,7 +10727,7 @@
     "description_origin": "portal",
     "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
     "accepted_at": "2026-10-15T16:04:27.917Z",
-    "scraped_at": "2026-10-15T16:04:27.917Z",
+    "scraped_at": "2026-12-02T18:13:24.312Z",
     "attachments": [
       {
         "filename": "Supporting Family Time Worker JDPS.docx",
