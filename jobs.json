@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B 9F2D / 1",
+    "source": "xms",
+    "source_ref": "000B 9F2D / 1",
+    "source_revision": null,
+    "job_id": "000B 9F2D / 1",
+    "job_title": "Service Manager - Children in Care",
+    "client": "Barnsley Hiring, Yorkshire Collaboration",
+    "procurer": "Yorkshire Collaboration",
+    "working_address": "Westgate Plaza One, 1 Westgate, Western Street, Barnsley, South Yorkshire, S70 2DR, United Kingdom",
+    "city": "Barnsley",
+    "postcode": "S70 2DR",
+    "start_date": "2026-12-21",
+    "end_date": "2027-03-19",
+    "pay_from": "32.85",
+    "pay_to": "32.85",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "Service Manager – Children in Care and Care Leavers (Future Directions)\n\nResponsible for: Children in Care Teams x 2 and Future Directions Teams x 2\n\nWe are looking for an experienced service manager with experience of working with children in care and care leavers. We want an individual with strong leadership skills to lead and motivate staff, you will have strategic planning skills to drive forward services and a passion for improving the lives of children in the care system and care experienced young adults.  You will always question ‘would this be good enough for my child’. You will be solution focused and have significant experience of working in a children in care / care leaver service in a management capacity, including with senior leaders and multi-disciplinary partner agencies. Other key responsibilities include managing staff, overseeing budgets, performance management, ensuring quality of care in all forms of homes for children and overseeing the day to day running of the two service area’s ensuring it meets and exceeds national standards. If you are committed to the highest standards of Social Work practice in supporting our managers and social workers to achieve the best outcomes for children, young adults and families we want to hear from you.\n\nWe have tremendous ambition for our children and young people in Barnsley as a place of possibilities and are making multi million pound investment into their future.  Whilst we are proud of our current Ofsted rating of ‘Good’, we are far from complacent and recognise the increasingly challenging context in which we operate.  Barnsley’s real political and corporate commitment to children’s services has been recently demonstrated by a multi-million recurring investment into the service to further develop our workforce, improve our model of practice, create a new social care academy and deploy greater use of technology.",
+    "raw_portal_description": "Service Manager – Children in Care and Care Leavers (Future Directions)\n\nResponsible for: Children in Care Teams x 2 and Future Directions Teams x 2\n\nWe are looking for an experienced service manager with experience of working with children in care and care leavers. We want an individual with strong leadership skills to lead and motivate staff, you will have strategic planning skills to drive forward services and a passion for improving the lives of children in the care system and care experienced young adults.  You will always question ‘would this be good enough for my child’. You will be solution focused and have significant experience of working in a children in care / care leaver service in a management capacity, including with senior leaders and multi-disciplinary partner agencies. Other key responsibilities include managing staff, overseeing budgets, performance management, ensuring quality of care in all forms of homes for children and overseeing the day to day running of the two service area’s ensuring it meets and exceeds national standards. If you are committed to the highest standards of Social Work practice in supporting our managers and social workers to achieve the best outcomes for children, young adults and families we want to hear from you.\n\nWe have tremendous ambition for our children and young people in Barnsley as a place of possibilities and are making multi million pound investment into their future.  Whilst we are proud of our current Ofsted rating of ‘Good’, we are far from complacent and recognise the increasingly challenging context in which we operate.  Barnsley’s real political and corporate commitment to children’s services has been recently demonstrated by a multi-million recurring investment into the service to further develop our workforce, improve our model of practice, create a new social care academy and deploy greater use of technology.",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1512764?backToItem=&initialLoad=&tab=&_xmscs=a07c6e65d1717080aee8e9a1c325ef4a39e34d034480e11bc3711816105f2416b635d8fd63c5d47c",
+    "accepted_at": "2026-12-04T16:59:58.507Z",
+    "scraped_at": "2026-12-04T16:59:58.507Z",
+    "attachments": [
+      {
+        "filename": "89648 Service Manager Childrens Social Care Profile 20190319.pdf",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145059?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B 9F2D _ 1/89648 Service Manager Childrens Social Care Profile 20190319.pdf",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/pdf",
+        "declaredMimeType": "application/pdf",
+        "detectedMimeType": "application/pdf",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "a94c7a7791d1b903a5831514c338781113ca28713cc48d8cc6a2ebfe7887fc42",
+        "contentBytes": 137738,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-04T16:59:58.580Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B 9F95 / 1",
     "source": "xms",
     "source_ref": "000B 9F95 / 1",
