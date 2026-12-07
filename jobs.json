@@ -21,14 +21,14 @@
     "description": "5 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nSuppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.",
     "raw_portal_description": "5 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nSuppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.",
     "description_origin": "portal",
-    "detail_url": "https://xms-portal.com/xms/distribution/show/1513185?backToItem=&initialLoad=&tab=&_xmscs=f87955fee0e60ed4ec27005849dba07c433d6e1134414ea3906b135879dd1a502ceb31d7d4f0e55a",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1513185",
     "accepted_at": "2026-12-07T14:26:18.229Z",
-    "scraped_at": "2026-12-07T14:26:18.229Z",
+    "scraped_at": "2026-12-07T14:47:38.683Z",
     "attachments": [
       {
         "filename": "DfE Attributes 2025.xls",
         "url": "https://xms-portal.com/xms/distribution/viewAttachment/145057?attachmentClass=ItemAttachment",
-        "localPath": "/Users/robarnold/harvester/data/attachments/000B 9F1B _ 1/DfE Attributes 2025.xls",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B 9F1B _ 1/DfE Attributes 2025-3.xls",
         "downloaded": true,
         "httpContentTypeRaw": "application/vnd.ms-excel",
         "declaredMimeType": "application/vnd.ms-excel",
@@ -38,7 +38,7 @@
         "contentBytes": 67584,
         "contentTypeAgreement": "match",
         "contentProvenanceComplete": true,
-        "contentProvenanceRecordedAt": "2026-12-07T14:26:18.283Z"
+        "contentProvenanceRecordedAt": "2026-12-07T14:47:38.743Z"
       }
     ]
   },
@@ -62742,6 +62742,33 @@
         "contentProvenanceRecordedAt": null
       }
     ]
+  },
+  {
+    "item_id": "prism:OR125784",
+    "source": "prism",
+    "source_ref": "OR125784",
+    "source_revision": null,
+    "job_id": "OR125784",
+    "job_title": "Social Worker – Children & Families – DfE (Hybrid) - Social Care Qualified",
+    "client": "Central Bedfordshire Council",
+    "procurer": "Aisha Davis",
+    "working_address": "Monks Walk, Chicksands, Shefford, Central Bedfordshire, SG17 5TQ, United Kingdom",
+    "city": "Central Bedfordshire",
+    "postcode": "SG17 5TQ",
+    "start_date": "2027-01-11",
+    "end_date": "",
+    "pay_from": "29.28",
+    "pay_to": "39.00",
+    "pay_type": "per hour",
+    "ir35": "Inside",
+    "ir35_note": "References need to be uploaded to Matrix for review before interview will be offered.",
+    "description": ": Social Worker - Level 1 & 2 - Children Services Locality Team\n\nTeam: Family Help\n\nHours: 37 hours per week\n\nLocation: Working from home and any CBC offices, including Priory House, Shefford and Grove View, Dunstable. You will be expected to attend a CBC office location as often as needed to carry out your role.\nContract Type: Hybrid contract\n\nAbout the role\n\nCentral Bedfordshire Council is looking for Social Workers who are passionate about getting it right for children and their families the first time.\n\nWe are recruiting Social Workers who have at least five years post qualifying experience and a good understanding of how to apply different social work theories and models, which support ideas and the delivery of imaginative ambitious interventions that improve outcomes for children, young people, and their families through child in need, child protection and court work.\n\nCentral Bedfordshire is aspiring to progress from the current ‘Good’ Ofsted rating to be an ‘Outstanding’ Children’s Services, ensuring that our children and young people have the best support and achieve their best outcomes.\n\nAs part of our Families First journey, Social Workers in Family Help now support children from assessment onwards enabling them to build up meaningful relationships with families and create lasting change. We focus on ensuring children receive timely support and reduce the number of children we have coming into local authority care.\n\nCentral Bedfordshire is a Good and award winning Local Authority.\n\nAbout you\n\nYou will have:\n\nExperience in managing a varied caseload of children, visiting families, completing direct work with children to understand their views and lived experiences.\n\nExperience chairing multi-agency meetings and liaising with a range of other professionals to support our most vulnerable children.\n\nProven experience having an impact on families in achieving positive outcomes for children\n\nExcellent verbal communication skills to enable you to communicate effectively with children, parents and other agencies, and the written skills to present high-quality assessments and reports.\n\nA passion for delivery of high quality services and interventions to vulnerable children\n\nCourt experience is essential\n\nComments\n\nReferences need to be uploaded to Matrix for review before interview will be offered.",
+    "raw_portal_description": ": Social Worker - Level 1 & 2 - Children Services Locality Team\n\nTeam: Family Help\n\nHours: 37 hours per week\n\nLocation: Working from home and any CBC offices, including Priory House, Shefford and Grove View, Dunstable. You will be expected to attend a CBC office location as often as needed to carry out your role.\nContract Type: Hybrid contract\n\nAbout the role\n\nCentral Bedfordshire Council is looking for Social Workers who are passionate about getting it right for children and their families the first time.\n\nWe are recruiting Social Workers who have at least five years post qualifying experience and a good understanding of how to apply different social work theories and models, which support ideas and the delivery of imaginative ambitious interventions that improve outcomes for children, young people, and their families through child in need, child protection and court work.\n\nCentral Bedfordshire is aspiring to progress from the current ‘Good’ Ofsted rating to be an ‘Outstanding’ Children’s Services, ensuring that our children and young people have the best support and achieve their best outcomes.\n\nAs part of our Families First journey, Social Workers in Family Help now support children from assessment onwards enabling them to build up meaningful relationships with families and create lasting change. We focus on ensuring children receive timely support and reduce the number of children we have coming into local authority care.\n\nCentral Bedfordshire is a Good and award winning Local Authority.\n\nAbout you\n\nYou will have:\n\nExperience in managing a varied caseload of children, visiting families, completing direct work with children to understand their views and lived experiences.\n\nExperience chairing multi-agency meetings and liaising with a range of other professionals to support our most vulnerable children.\n\nProven experience having an impact on families in achieving positive outcomes for children\n\nExcellent verbal communication skills to enable you to communicate effectively with children, parents and other agencies, and the written skills to present high-quality assessments and reports.\n\nA passion for delivery of high quality services and interventions to vulnerable children\n\nCourt experience is essential\n\nComments\n\nReferences need to be uploaded to Matrix for review before interview will be offered.",
+    "description_origin": "portal",
+    "detail_url": "https://prism.workforce.teammatrix.com/MatrixWorkforce/Order?Tab=0&GUID=9412d941-bc0f-4f7a-ba52-2b0ab0f86f4a",
+    "accepted_at": null,
+    "scraped_at": "2026-12-07T15:41:04.876Z",
+    "attachments": []
   },
   {
     "item_id": "prism:OR125827",
