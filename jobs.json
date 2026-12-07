@@ -1,5 +1,32 @@
 [
   {
+    "item_id": "comensura:5311709",
+    "source": "comensura",
+    "source_ref": "5311709",
+    "source_revision": null,
+    "job_id": "5311709",
+    "job_title": "Social Worker - Childrens Services (Social Care - Qualified)",
+    "client": "Lancashire County Council",
+    "procurer": null,
+    "working_address": "Fishergate, Leyland, Preston, Lancashire, PR1 8RE",
+    "city": "Preston",
+    "postcode": "PR1 8RE",
+    "start_date": "2026-12-10",
+    "end_date": "2027-03-10",
+    "pay_from": "39.00",
+    "pay_to": "39.00",
+    "pay_type": "per hour",
+    "ir35": null,
+    "ir35_note": null,
+    "description": "Department : Family Safeguarding Fylde Coast Fleetwood\nInterview Date ASAP\nSee Attached JD for full details.\nCandidates MUST have:\nExperience of court proceedings [public and private] and child protection\nALL CANDIDATES MUST\n• have at least three years' experience in a permanent post within a local authority\n• not have held a permanent or fixed-term position with an LA within the last 12 weeks",
+    "raw_portal_description": "Department : Family Safeguarding Fylde Coast Fleetwood\nInterview Date ASAP\nSee Attached JD for full details.\nCandidates MUST have:\nExperience of court proceedings [public and private] and child protection\nALL CANDIDATES MUST\n• have at least three years' experience in a permanent post within a local authority\n• not have held a permanent or fixed-term position with an LA within the last 12 weeks",
+    "description_origin": "portal",
+    "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
+    "accepted_at": "2026-12-07T13:27:59.643Z",
+    "scraped_at": "2026-12-07T13:27:59.643Z",
+    "attachments": []
+  },
+  {
     "item_id": "000B 99C1 / 1",
     "source": "xms",
     "source_ref": "000B 99C1 / 1",
@@ -21,14 +48,14 @@
     "description": "5 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nSuppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.",
     "raw_portal_description": "5 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nSuppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.",
     "description_origin": "portal",
-    "detail_url": "https://xms-portal.com/xms/distribution/show/1513079?backToItem=&initialLoad=&tab=&_xmscs=43f0e97cdce3e49c91ee662d1d9da36f5f28eac8e52c17ee81f0f47b8fe917349f92ded22b1b63b1",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1513079",
     "accepted_at": "2026-12-07T12:55:36.389Z",
-    "scraped_at": "2026-12-07T12:55:36.389Z",
+    "scraped_at": "2026-12-07T13:17:39.414Z",
     "attachments": [
       {
         "filename": "DfE Attributes 2025.xls",
         "url": "https://xms-portal.com/xms/distribution/viewAttachment/144832?attachmentClass=ItemAttachment",
-        "localPath": "/Users/robarnold/harvester/data/attachments/000B 99C1 _ 1/DfE Attributes 2025.xls",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B 99C1 _ 1/DfE Attributes 2025-3.xls",
         "downloaded": true,
         "httpContentTypeRaw": "application/vnd.ms-excel",
         "declaredMimeType": "application/vnd.ms-excel",
@@ -38,7 +65,7 @@
         "contentBytes": 67584,
         "contentTypeAgreement": "match",
         "contentProvenanceComplete": true,
-        "contentProvenanceRecordedAt": "2026-12-07T12:55:36.533Z"
+        "contentProvenanceRecordedAt": "2026-12-07T13:17:39.461Z"
       }
     ]
   },
