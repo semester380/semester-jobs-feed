@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B 9FBE / 1",
+    "source": "xms",
+    "source_ref": "000B 9FBE / 1",
+    "source_revision": null,
+    "job_id": "000B 9FBE / 1",
+    "job_title": "Children's Social Worker - Locality, Duty, CWD & The Hub [Wigan]",
+    "client": "Wigan Council, GM Collaboration",
+    "procurer": null,
+    "working_address": "College Avenue, , Wigan, Greater Manchester, WN1 1NJ, United Kingdom",
+    "city": "Wigan",
+    "postcode": "WN1 1NJ",
+    "start_date": "2027-01-04",
+    "end_date": "2027-02-26",
+    "pay_from": "38",
+    "pay_to": "38",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "We require 1 Social Worker for Wigan Children's Duty Team. The Duty service consists of five teams and therefore you will be on duty for 1 week every 5 weeks.\n\nJoin a fast-paced and supportive Duty Service where no two days are the same. You will work with children and families at the point they need us most, undertaking assessments, responding to safeguarding concerns and making timely decisions that help keep children safe. We are looking for skilled, child-focused social workers who thrive in a collaborative environment and are committed to making a positive difference to the lives of children and families across Wigan.\n\nWe believe our workforce is our greatest asset and we will ensure you have the right support and a positive working environment to deliver outstanding social care to children, young people and families.\n\nThis is a hybrid role with a minimum of 2 days in the office per week.",
+    "raw_portal_description": "We require 1 Social Worker for Wigan Children's Duty Team. The Duty service consists of five teams and therefore you will be on duty for 1 week every 5 weeks.\n\nJoin a fast-paced and supportive Duty Service where no two days are the same. You will work with children and families at the point they need us most, undertaking assessments, responding to safeguarding concerns and making timely decisions that help keep children safe. We are looking for skilled, child-focused social workers who thrive in a collaborative environment and are committed to making a positive difference to the lives of children and families across Wigan.\n\nWe believe our workforce is our greatest asset and we will ensure you have the right support and a positive working environment to deliver outstanding social care to children, young people and families.\n\nThis is a hybrid role with a minimum of 2 days in the office per week.",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1513041?backToItem=&initialLoad=&tab=&_xmscs=a5ab8fc48524fbe4f4a6af1f0d3599ea2f0e6afa6ae7a9d3d949f4ddfbc4b535861a316b935e6968",
+    "accepted_at": "2026-12-07T12:52:46.217Z",
+    "scraped_at": "2026-12-07T12:52:46.217Z",
+    "attachments": [
+      {
+        "filename": "DfE Attributes 2025.xls",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145081?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B 9FBE _ 1/DfE Attributes 2025.xls",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/vnd.ms-excel",
+        "declaredMimeType": "application/vnd.ms-excel",
+        "detectedMimeType": "application/vnd.ms-excel",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "c0ba7924ef16d9ef828c3c29bd0e23abbf3fbe5936bbd6dabd3eb77ebbdacd18",
+        "contentBytes": 67584,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-07T12:52:46.289Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B 9FBC / 1",
     "source": "xms",
     "source_ref": "000B 9FBC / 1",
