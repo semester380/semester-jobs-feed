@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "comensura:5311906",
+    "source": "comensura",
+    "source_ref": "5311906",
+    "source_revision": null,
+    "job_id": "5311906",
+    "job_title": "Homeless Prevention Officer (Housing)",
+    "client": "Redcar and Cleveland Borough Council",
+    "procurer": null,
+    "working_address": "Floor 2, Redcar & Cleveland House, TS10 1RT",
+    "city": "Redcar & Cleveland House",
+    "postcode": "TS10 1RT",
+    "start_date": "2026-12-14",
+    "end_date": "2027-03-31",
+    "pay_from": "22.11",
+    "pay_to": "22.11",
+    "pay_type": "per hour",
+    "ir35": null,
+    "ir35_note": null,
+    "description": "Looking for a very experienced Homelessness prevention officer with sound knowledge of the Housing legislation and how to apply it.",
+    "raw_portal_description": "Looking for a very experienced Homelessness prevention officer with sound knowledge of the Housing legislation and how to apply it.",
+    "description_origin": "portal",
+    "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
+    "accepted_at": "2026-12-08T19:57:50.953Z",
+    "scraped_at": "2026-12-08T19:57:50.953Z",
+    "attachments": [
+      {
+        "filename": "Homelessness Prevention Officer JDPS FINAL (1).doc",
+        "url": "https://uk.comensura.net/cnet5/Suppliers/Api/Files/Orders/5311906/File/228856",
+        "localPath": "/Users/robarnold/harvester/data/attachments/comensura-5311906/228856-032a3eaa8cb26de45b97a5f5cf25fc0425944d005411881321f1d227692a8bbb.source",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/octet-stream",
+        "declaredMimeType": "application/octet-stream",
+        "detectedMimeType": "application/msword",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "032a3eaa8cb26de45b97a5f5cf25fc0425944d005411881321f1d227692a8bbb",
+        "contentBytes": 78848,
+        "contentTypeAgreement": "generic-compatible",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-08T19:57:51.194Z"
+      }
+    ]
+  },
+  {
     "item_id": "comensura:5311861",
     "source": "comensura",
     "source_ref": "5311861",
