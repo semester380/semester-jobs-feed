@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B A05B / 1",
+    "source": "xms",
+    "source_ref": "000B A05B / 1",
+    "source_revision": null,
+    "job_id": "000B A05B / 1",
+    "job_title": "Family Support Worker [Trafford]",
+    "client": "Trafford Council, GM Collaboration",
+    "procurer": null,
+    "working_address": "TALBOT ROAD, , MANCHESTER, GREATER MANCHESTER, M32 0TH, United Kingdom",
+    "city": "MANCHESTER",
+    "postcode": "M32 0TH",
+    "start_date": "2026-12-17",
+    "end_date": "2027-05-30",
+    "pay_from": "18.82",
+    "pay_to": "18.82",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "Family Support Worker\n\nUmbrella - £24.24\n\nLocation: Trafford Town Hall, Talbot Road, Stretford M32 0TH\n\nWorking Arrangements:  Hybrid\n\nWorking Hours: Full Time\n\nYou will be required to drive as part of this role\n\nEnd Date:31/05/2027\n\nHiring Manager: Rachael Scott/ Rachel Carter-Browne\n\nPay rate - £18.82 per hour\n\nThis is an exciting opportunity to be part of a service that works closely with children and families to offer them the right help t the right time, from the right professional. You will provide targeted support to children and families to build upon their and address any areas of need. You will work closely with multi agency partners to deliver family plans and improve outcomes for children and families. We would encourage any applicant who have specialist knowledge in mental health, domestic abuse, harmful substance misuse or complex family dynamics to apply.\n\n Your Main Priorities\n\nUndertaking a holistic assessment of need and co-ordinating a tailored package of support. Using a multi-agency approach and bringing together relevant services to ensure the right help is provided for children and families.\nAssessing risk and formulating multi-agency plans to meet families’ needs.\nBeing committed to working in a whole family way through the development of effective relationships with parents and their family members using a restorative practice approach.\nWorking in partnership with families who are experiencing challenging situations/circumstances, to achieve positive outcomes for the whole family.\n\nKey duties\n\nManaging and co-ordinating an identified caseload of families who may have complex needs, delivering appropriate evidence-based interventions in partnership with families, carers, and other professionals, to ensure that a support package is in place to meet their needs.\nWorking proactively with families to gain their trust and respect providing support and empowerment. Encouraging their engagement with identified services and recognising the barriers to this, including adverse childhood experiences, to avoid crisis and escalation where possible.",
+    "raw_portal_description": "Family Support Worker\n\nUmbrella - £24.24\n\nLocation: Trafford Town Hall, Talbot Road, Stretford M32 0TH\n\nWorking Arrangements:  Hybrid\n\nWorking Hours: Full Time\n\nYou will be required to drive as part of this role\n\nEnd Date:31/05/2027\n\nHiring Manager: Rachael Scott/ Rachel Carter-Browne\n\nPay rate - £18.82 per hour\n\nThis is an exciting opportunity to be part of a service that works closely with children and families to offer them the right help t the right time, from the right professional. You will provide targeted support to children and families to build upon their and address any areas of need. You will work closely with multi agency partners to deliver family plans and improve outcomes for children and families. We would encourage any applicant who have specialist knowledge in mental health, domestic abuse, harmful substance misuse or complex family dynamics to apply.\n\n Your Main Priorities\n\nUndertaking a holistic assessment of need and co-ordinating a tailored package of support. Using a multi-agency approach and bringing together relevant services to ensure the right help is provided for children and families.\nAssessing risk and formulating multi-agency plans to meet families’ needs.\nBeing committed to working in a whole family way through the development of effective relationships with parents and their family members using a restorative practice approach.\nWorking in partnership with families who are experiencing challenging situations/circumstances, to achieve positive outcomes for the whole family.\n\nKey duties\n\nManaging and co-ordinating an identified caseload of families who may have complex needs, delivering appropriate evidence-based interventions in partnership with families, carers, and other professionals, to ensure that a support package is in place to meet their needs.\nWorking proactively with families to gain their trust and respect providing support and empowerment. Encouraging their engagement with identified services and recognising the barriers to this, including adverse childhood experiences, to avoid crisis and escalation where possible.",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1513739?backToItem=&initialLoad=&tab=&_xmscs=32d83553cfa67ff0f4ea418176f9ccab133472da81917af69b4417460e730b3beeeb95de840d9459",
+    "accepted_at": "2026-12-08T15:17:22.631Z",
+    "scraped_at": "2026-12-08T15:17:22.631Z",
+    "attachments": [
+      {
+        "filename": "Family Support Worker.docx",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145111?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A05B _ 1/Family Support Worker.docx",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "declaredMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "detectedMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "b9e9f0d4349194e9e50566c263d3f86d0e2aba8a27a59bb7f7d4225ea96a7663",
+        "contentBytes": 1562691,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-08T15:17:23.034Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B A07F / 1",
     "source": "xms",
     "source_ref": "000B A07F / 1",
