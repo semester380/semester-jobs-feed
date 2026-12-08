@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "comensura:5311837",
+    "source": "comensura",
+    "source_ref": "5311837",
+    "source_revision": null,
+    "job_id": "5311837",
+    "job_title": "Mou - Childrens Social Care - Social Worker (Social Care Qualified)",
+    "client": "Northumberland County Council",
+    "procurer": null,
+    "working_address": "Floor Block 1 - Level 2, County Hall, NE61 2EF",
+    "city": "County Hall",
+    "postcode": "NE61 2EF",
+    "start_date": "2026-12-14",
+    "end_date": "2027-02-28",
+    "pay_from": "27.56",
+    "pay_to": "27.56",
+    "pay_type": "per hour",
+    "ir35": null,
+    "ir35_note": null,
+    "description": "2 x qualified social worker required as soon as possible. Temporary recruitment only. End date is currently unknown.",
+    "raw_portal_description": "2 x qualified social worker required as soon as possible. Temporary recruitment only. End date is currently unknown.",
+    "description_origin": "portal",
+    "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
+    "accepted_at": "2026-12-08T14:33:56.903Z",
+    "scraped_at": "2026-12-08T14:33:56.903Z",
+    "attachments": [
+      {
+        "filename": "Social worker - new template April 2026 (1).docx",
+        "url": "https://uk.comensura.net/cnet5/Suppliers/Api/Files/Orders/5311837/File/228817",
+        "localPath": "/Users/robarnold/harvester/data/attachments/comensura-5311837/228817-57613f4f1a9880d6b914da1b1241c1da3000c52d1bd0e94464332ec36e22ce14.source",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/octet-stream",
+        "declaredMimeType": "application/octet-stream",
+        "detectedMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "57613f4f1a9880d6b914da1b1241c1da3000c52d1bd0e94464332ec36e22ce14",
+        "contentBytes": 69496,
+        "contentTypeAgreement": "generic-compatible",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-08T14:33:57.136Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B 9FA6 / 1",
     "source": "xms",
     "source_ref": "000B 9FA6 / 1",
@@ -62972,6 +63015,33 @@
         "contentProvenanceRecordedAt": null
       }
     ]
+  },
+  {
+    "item_id": "prism:OR126046",
+    "source": "prism",
+    "source_ref": "OR126046",
+    "source_revision": null,
+    "job_id": "OR126046",
+    "job_title": "Business Support Officer - Grade 3 - Admin & Clerical",
+    "client": "Birmingham Children's Trust",
+    "procurer": "Darren Shuster",
+    "working_address": "One Avenue Road, Aston, Birmingham, West Midlands, B6 4DU, United Kingdom",
+    "city": "Birmingham",
+    "postcode": "B6 4DU",
+    "start_date": "2027-01-04",
+    "end_date": "",
+    "pay_from": "12.71",
+    "pay_to": "16.35",
+    "pay_type": "per hour",
+    "ir35": "Inside",
+    "ir35_note": "None",
+    "description": "TBC",
+    "raw_portal_description": "TBC",
+    "description_origin": "portal",
+    "detail_url": "https://prism.workforce.teammatrix.com/MatrixWorkforce/Order?Tab=0&GUID=5dcec4fd-3b36-41be-bd58-ef462d46347f",
+    "accepted_at": null,
+    "scraped_at": "2026-12-08T14:32:44.026Z",
+    "attachments": []
   },
   {
     "item_id": "prism:OR125908",
