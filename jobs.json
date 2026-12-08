@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B A0B9 / 1",
+    "source": "xms",
+    "source_ref": "000B A0B9 / 1",
+    "source_revision": null,
+    "job_id": "000B A0B9 / 1",
+    "job_title": "Occupational Therapist",
+    "client": "SCC_Authorising, Sheffield City Council",
+    "procurer": null,
+    "working_address": "Howden House, Union Street, Sheffield, South Yorkshire, S1 2SH, United Kingdom",
+    "city": "Sheffield",
+    "postcode": "S1 2SH",
+    "start_date": "2026-12-14",
+    "end_date": "2027-04-02",
+    "pay_from": "30",
+    "pay_to": "30",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "We are seeking an experienced and HCPC-registered Occupational Therapist to join a busy Housing and Adaptations service. You will play a key role in supporting adults and children with physical and sensory disabilities, enabling them to live safely and independently within their homes and communities.\n\nWorking closely with Housing, Social Care, Health Services and external contractors, you will undertake specialist occupational therapy assessments and provide recommendations for equipment, adaptations and rehousing solutions that promote independence and improve quality of life.\n\nKey Responsibilities\n\nCarry out comprehensive occupational therapy assessments for adults and children with physical and sensory disabilities.\nAssess equipment, adaptation, moving and handling, transfer, and social care needs.\nRecommend, arrange and review specialist equipment and major/minor adaptations.\nWork collaboratively with Housing Technical Officers, contractors, social workers, and health professionals.\nUndertake home visits to assess accessibility and suitability of properties.\nSupport housing-related interventions, including medical rehousing assessments where required.\nProvide advice and guidance to service users, families, carers and other professionals.\nMaintain accurate assessment records, reports and case management documentation.\nParticipate in duty cover arrangements and respond to referrals in line with service priorities.\nContribute to service improvements, housing initiatives and best practice developments.\nEnsure all work is carried out in accordance with relevant legislation, professional standards and local authority policies. [Occ Therap...5.2018.doc | Word]\n\nEssential Requirements\n\nDegree or Diploma in Occupational Therapy.\nCurrent HCPC registration.\nExperience working as an Occupational Therapist within a community, housing, local authority, or social care setting.\nStrong knowledge of equipment provision, home adaptations, moving and handling, and disability legislation.\nExperience undertaking functional assessments within service users' homes.\nExcellent communication, report writing and organisational skills.\nAbility to work independently whilst contributing effectively within a multidisciplinary team.\nFull UK driving licence and access to a vehicle, or the ability to travel across the city to conduct visits.",
+    "raw_portal_description": "We are seeking an experienced and HCPC-registered Occupational Therapist to join a busy Housing and Adaptations service. You will play a key role in supporting adults and children with physical and sensory disabilities, enabling them to live safely and independently within their homes and communities.\n\nWorking closely with Housing, Social Care, Health Services and external contractors, you will undertake specialist occupational therapy assessments and provide recommendations for equipment, adaptations and rehousing solutions that promote independence and improve quality of life.\n\nKey Responsibilities\n\nCarry out comprehensive occupational therapy assessments for adults and children with physical and sensory disabilities.\nAssess equipment, adaptation, moving and handling, transfer, and social care needs.\nRecommend, arrange and review specialist equipment and major/minor adaptations.\nWork collaboratively with Housing Technical Officers, contractors, social workers, and health professionals.\nUndertake home visits to assess accessibility and suitability of properties.\nSupport housing-related interventions, including medical rehousing assessments where required.\nProvide advice and guidance to service users, families, carers and other professionals.\nMaintain accurate assessment records, reports and case management documentation.\nParticipate in duty cover arrangements and respond to referrals in line with service priorities.\nContribute to service improvements, housing initiatives and best practice developments.\nEnsure all work is carried out in accordance with relevant legislation, professional standards and local authority policies. [Occ Therap...5.2018.doc | Word]\n\nEssential Requirements\n\nDegree or Diploma in Occupational Therapy.\nCurrent HCPC registration.\nExperience working as an Occupational Therapist within a community, housing, local authority, or social care setting.\nStrong knowledge of equipment provision, home adaptations, moving and handling, and disability legislation.\nExperience undertaking functional assessments within service users' homes.\nExcellent communication, report writing and organisational skills.\nAbility to work independently whilst contributing effectively within a multidisciplinary team.\nFull UK driving licence and access to a vehicle, or the ability to travel across the city to conduct visits.",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1513425?backToItem=&initialLoad=&tab=&_xmscs=3702c60ddf8b434875d8b57d100b332bb821aa9b7226ec0d99ee410a082a9d661c42bdf156c47df3",
+    "accepted_at": "2026-12-08T08:56:14.638Z",
+    "scraped_at": "2026-12-08T08:56:14.638Z",
+    "attachments": [
+      {
+        "filename": "Occ TherapistGrade7 JDPS 03.05.2018.doc",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145125?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A0B9 _ 1/Occ TherapistGrade7 JDPS 03.05.2018.doc",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/msword",
+        "declaredMimeType": "application/msword",
+        "detectedMimeType": "application/msword",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "db0ee2e7fd074116b45651b3ad25354f1e9413ca0af0b4d2f7657b288a2deb0f",
+        "contentBytes": 154112,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-08T08:56:15.210Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B A008 / 1",
     "source": "xms",
     "source_ref": "000B A008 / 1",
