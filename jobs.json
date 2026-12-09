@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B 98B4 / 1",
+    "source": "xms",
+    "source_ref": "000B 98B4 / 1",
+    "source_revision": null,
+    "job_id": "000B 98B4 / 1",
+    "job_title": "Childrens Social Worker [Manchester City Council]",
+    "client": "Manchester City Council, GM Collaboration",
+    "procurer": null,
+    "working_address": "Etrop Court, Rowlandsway, Manchester, Lancashire, M22 5RG, United Kingdom",
+    "city": "Manchester",
+    "postcode": "M22 5RG",
+    "start_date": "2027-01-04",
+    "end_date": "2027-06-01",
+    "pay_from": "35",
+    "pay_to": "35",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "Looking for experienced and enthusiastic assessing and supervising social workers to work as part of a busy, forward-thinking Kinship Service supporting children to remain in the care of their families. Workers on the team will have a mixed caseload of court assessments and supervisions, where they will be supporting families to progress to permanence through SGO. We are seeking to recruit social workers who:\n\n- are experienced in completing high-quality, analytical, robust and defensible Form K (or similar) kinship assessments and support plans for court and Fostering Panel\n\n- are motivated, organised and able to prioritise workload to meet tight deadlines\n\n- have a good understanding of therapeutic, trauma-informed ways of supporting kinship families\n\n\n\n5 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nSuppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.",
+    "raw_portal_description": "Looking for experienced and enthusiastic assessing and supervising social workers to work as part of a busy, forward-thinking Kinship Service supporting children to remain in the care of their families. Workers on the team will have a mixed caseload of court assessments and supervisions, where they will be supporting families to progress to permanence through SGO. We are seeking to recruit social workers who:\n\n- are experienced in completing high-quality, analytical, robust and defensible Form K (or similar) kinship assessments and support plans for court and Fostering Panel\n\n- are motivated, organised and able to prioritise workload to meet tight deadlines\n\n- have a good understanding of therapeutic, trauma-informed ways of supporting kinship families\n\n\n\n5 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nSuppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1514477?backToItem=&initialLoad=&tab=&_xmscs=fab6d55f849de5c2f96e509011bae798c8bb4730c01af9a7f286cc281c8d8cd444fb02dc42e2e7f2",
+    "accepted_at": "2026-12-09T16:20:15.923Z",
+    "scraped_at": "2026-12-09T16:20:15.923Z",
+    "attachments": [
+      {
+        "filename": "DfE Attributes 2025.xls",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/144773?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B 98B4 _ 1/DfE Attributes 2025.xls",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/vnd.ms-excel",
+        "declaredMimeType": "application/vnd.ms-excel",
+        "detectedMimeType": "application/vnd.ms-excel",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "c0ba7924ef16d9ef828c3c29bd0e23abbf3fbe5936bbd6dabd3eb77ebbdacd18",
+        "contentBytes": 67584,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-09T16:20:15.975Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B A276 / 1",
     "source": "xms",
     "source_ref": "000B A276 / 1",
