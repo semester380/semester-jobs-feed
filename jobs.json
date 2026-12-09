@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "comensura:5311788",
+    "source": "comensura",
+    "source_ref": "5311788",
+    "source_revision": null,
+    "job_id": "5311788",
+    "job_title": "Family Service Worker (Jajb4267 - G7) (Social and Healthcare Qualified)",
+    "client": "Cheshire East Council",
+    "procurer": null,
+    "working_address": "Delamere Street, Crewe, Cheshire, CW1 2JZ",
+    "city": "Crewe",
+    "postcode": "CW1 2JZ",
+    "start_date": "2026-12-14",
+    "end_date": "2027-02-22",
+    "pay_from": "20.28",
+    "pay_to": "20.28",
+    "pay_type": "per hour",
+    "ir35": null,
+    "ir35_note": null,
+    "description": "A Recruitment Request number is required for all Orders, please state here: 20708\nFamily Time (Service) Worker - Key Responsibilities\nProvide high-quality, child-led family time and supervised contact for looked after children and young people with their families, within contact centres and the wider community. Support positive family interactions, ensure children's safety and wellbeing, and contribute to care planning through clear observation, recording, and feedback.\nDeliver a responsive, needs-led family time and supervised contact service in contact centres and community settings, as directed by the Family Time Manager.\nSupport children, young people, and families to experience positive, child-focused family time and contact.\nMaintain accurate, timely, and high-quality recordings in line with service requirements.\nBuild and maintain effective working relationships with children, families, and partner professionals.\nAttend planning and review meetings, providing feedback and observations to support care planning.\nWork flexibly, including early mornings, evenings, weekends, and travel across Cheshire East to meet service needs.\nEssential Requirements\nFull UK Driving Licence and access to transport.\nAbility to travel throughout Cheshire East & surrounding areas.\nFlexibility to work outside normal office hours as required.\nPlease confirm which DBS is required for this role.\n(Delete the lines which are not applicable and leave the option that is required)\n5. Enhanced – including barred:\na. Children’s barred list\nb. Adults barred list\nc. Both children’s and adults\nThis information is required for all Orders.\nIf you are unsure please refer to the GOV.UK website:\nFind out which DBS check is right for your employee - GOV.UK (www.gov.uk)",
+    "raw_portal_description": "A Recruitment Request number is required for all Orders, please state here: 20708\nFamily Time (Service) Worker - Key Responsibilities\nProvide high-quality, child-led family time and supervised contact for looked after children and young people with their families, within contact centres and the wider community. Support positive family interactions, ensure children's safety and wellbeing, and contribute to care planning through clear observation, recording, and feedback.\nDeliver a responsive, needs-led family time and supervised contact service in contact centres and community settings, as directed by the Family Time Manager.\nSupport children, young people, and families to experience positive, child-focused family time and contact.\nMaintain accurate, timely, and high-quality recordings in line with service requirements.\nBuild and maintain effective working relationships with children, families, and partner professionals.\nAttend planning and review meetings, providing feedback and observations to support care planning.\nWork flexibly, including early mornings, evenings, weekends, and travel across Cheshire East to meet service needs.\nEssential Requirements\nFull UK Driving Licence and access to transport.\nAbility to travel throughout Cheshire East & surrounding areas.\nFlexibility to work outside normal office hours as required.\nPlease confirm which DBS is required for this role.\n(Delete the lines which are not applicable and leave the option that is required)\n5. Enhanced – including barred:\na. Children’s barred list\nb. Adults barred list\nc. Both children’s and adults\nThis information is required for all Orders.\nIf you are unsure please refer to the GOV.UK website:\nFind out which DBS check is right for your employee - GOV.UK (www.gov.uk)",
+    "description_origin": "portal",
+    "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
+    "accepted_at": "2026-12-09T19:23:30.988Z",
+    "scraped_at": "2026-12-09T19:23:30.988Z",
+    "attachments": [
+      {
+        "filename": "JAJB4267 - Family Service Worker - JD and PS.pdf",
+        "url": "https://uk.comensura.net/cnet5/Suppliers/Api/Files/Orders/5311788/File/228794",
+        "localPath": "/Users/robarnold/harvester/data/attachments/comensura-5311788/228794-2ef0b6b5ac3456eaf1c9249f5903291321df1b9829deb62eb255da332cf3e468.source",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/octet-stream",
+        "declaredMimeType": "application/octet-stream",
+        "detectedMimeType": "application/pdf",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "2ef0b6b5ac3456eaf1c9249f5903291321df1b9829deb62eb255da332cf3e468",
+        "contentBytes": 121836,
+        "contentTypeAgreement": "generic-compatible",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-09T19:23:31.203Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B 98B4 / 1",
     "source": "xms",
     "source_ref": "000B 98B4 / 1",
