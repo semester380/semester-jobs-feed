@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "comensura:5312072",
+    "source": "comensura",
+    "source_ref": "5312072",
+    "source_revision": null,
+    "job_id": "5312072",
+    "job_title": "(scas) Support Worker (Social Care Unqualified)",
+    "client": null,
+    "procurer": null,
+    "working_address": "8 Reedling Court, Redhouse, Sunderland, Tyne and Wear, SR5 5JR",
+    "city": "Sunderland",
+    "postcode": "SR5 5JR",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-31",
+    "pay_from": "17.00",
+    "pay_to": "17.00",
+    "pay_type": "per hour",
+    "ir35": null,
+    "ir35_note": null,
+    "description": "Candidates will be required to commit to a rota\nSee attached advert.",
+    "raw_portal_description": "Candidates will be required to commit to a rota\nSee attached advert.",
+    "description_origin": "portal",
+    "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
+    "accepted_at": "2026-12-10T17:02:31.349Z",
+    "scraped_at": "2026-12-10T17:02:31.349Z",
+    "attachments": [
+      {
+        "filename": "Support Worker Days - Direct Care Oct26.docx",
+        "url": "https://uk.comensura.net/cnet5/Suppliers/Api/Files/Orders/5312072/File/228949",
+        "localPath": "/Users/robarnold/harvester/data/attachments/comensura-5312072/228949-b78ad2b8ac0fd2877430f9e28378720e45ea09bdf2986b59eaf538843d43c83a.source",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/octet-stream",
+        "declaredMimeType": "application/octet-stream",
+        "detectedMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "b78ad2b8ac0fd2877430f9e28378720e45ea09bdf2986b59eaf538843d43c83a",
+        "contentBytes": 39155,
+        "contentTypeAgreement": "generic-compatible",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-10T17:02:31.634Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B 9F4D / 1",
     "source": "xms",
     "source_ref": "000B 9F4D / 1",
