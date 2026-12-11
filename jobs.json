@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B A237 / 1",
+    "source": "xms",
+    "source_ref": "000B A237 / 1",
+    "source_revision": null,
+    "job_id": "000B A237 / 1",
+    "job_title": "Principal Development Officer Planning Control",
+    "client": "Bolton Council, GM Collaboration",
+    "procurer": null,
+    "working_address": "Victoria Square, , Bolton, Lancashire, BL1 1RU, United Kingdom",
+    "city": "Bolton",
+    "postcode": "BL1 1RU",
+    "start_date": "2026-12-21",
+    "end_date": "2027-06-25",
+    "pay_from": "55",
+    "pay_to": "55",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "There are two posts.\n\nIdeal candidate should work 2 days per week from the office.  Candidates need to be recruited from recruitment consultancies which specialise in providing senior  town planning officers.  The Development Management team are a good blend of young and experienced planning officers at all levels.  The vacancies are due to an experienced Principal officer leaving the LPA and also the need for experienced Principal Planning Officers to lead on major development schemes in the Borough. The roles are for an initial 6 month period with the potential for extension.",
+    "raw_portal_description": "There are two posts.\n\nIdeal candidate should work 2 days per week from the office.  Candidates need to be recruited from recruitment consultancies which specialise in providing senior  town planning officers.  The Development Management team are a good blend of young and experienced planning officers at all levels.  The vacancies are due to an experienced Principal officer leaving the LPA and also the need for experienced Principal Planning Officers to lead on major development schemes in the Borough. The roles are for an initial 6 month period with the potential for extension.",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1515040?backToItem=&initialLoad=&tab=&_xmscs=b69c6e68ef10ef3f3401f7d63e97b5e7c9a9affa98d0794560f2d821492d7359d1fc596d6f48146a",
+    "accepted_at": "2026-12-11T09:09:21.370Z",
+    "scraped_at": "2026-12-11T09:09:21.370Z",
+    "attachments": [
+      {
+        "filename": "Principal Planning Officer (Development Management) - Grade J JDPS.docx",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145221?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A237 _ 1/Principal Planning Officer (Development Management) - Grade J JDPS.docx",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "declaredMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "detectedMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "58b33efe5ad80a497cd7a15430cfff18f66f87ea3605d6ab2bd506817764b78b",
+        "contentBytes": 305243,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-11T09:09:21.601Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B 9D0F / 1",
     "source": "xms",
     "source_ref": "000B 9D0F / 1",
