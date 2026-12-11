@@ -22,7 +22,7 @@
     "raw_portal_description": "Essential - Current & Recent previous experience of using Academy (MRI) (last 365 days) system for the administration of Council tax, including all types of billing and recovery, Change of Liable Parties, Updating of Recovery stages & the input of earnings attachments, etc.\nDesirable - previous experience of using NEC Document Management EDMS system\n£17.04 PAYE, £21.88 Umbrella\n\nPlease state first part of Post code on top of CV\n\nNorth West England/North Wales based, Whilst the work will be a home based working environment, however they will need to attend Manchester for the onboarding and start up of Manchester City Council.",
     "description_origin": "portal",
     "detail_url": "https://xms-portal.com/xms/distribution/show/1515432?backToItem=&initialLoad=&tab=&_xmscs=ff1ceb7a76dac57182224a84ebd291e1a60777715dd6c59ad50d3e77728b719f04148109dad2cc2b",
-    "accepted_at": "2026-12-11T11:10:43.220Z",
+    "accepted_at": "2026-12-11T11:14:22.899Z",
     "scraped_at": "2026-12-11T11:10:43.220Z",
     "attachments": [
       {
@@ -66,12 +66,12 @@
     "description_origin": "portal",
     "detail_url": "https://xms-portal.com/xms/distribution/show/1515331",
     "accepted_at": "2026-12-11T10:51:11.084Z",
-    "scraped_at": "2026-12-11T11:02:36.392Z",
+    "scraped_at": "2026-12-11T11:13:23.024Z",
     "attachments": [
       {
         "filename": "DfE Attributes 2025.xls",
         "url": "https://xms-portal.com/xms/distribution/viewAttachment/145193?attachmentClass=ItemAttachment",
-        "localPath": "/Users/robarnold/harvester/data/attachments/000B A1D4 _ 1/DfE Attributes 2025-2.xls",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A1D4 _ 1/DfE Attributes 2025-3.xls",
         "downloaded": true,
         "httpContentTypeRaw": "application/vnd.ms-excel",
         "declaredMimeType": "application/vnd.ms-excel",
@@ -81,7 +81,7 @@
         "contentBytes": 67584,
         "contentTypeAgreement": "match",
         "contentProvenanceComplete": true,
-        "contentProvenanceRecordedAt": "2026-12-11T11:02:36.451Z"
+        "contentProvenanceRecordedAt": "2026-12-11T11:13:23.087Z"
       }
     ]
   },
