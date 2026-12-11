@@ -21,14 +21,14 @@
     "description": "MCC are in need of an advanced practitioner for the court and locality team which will evolve into a family help team - statutory child protection and court work.\n\n5 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nSuppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.",
     "raw_portal_description": "MCC are in need of an advanced practitioner for the court and locality team which will evolve into a family help team - statutory child protection and court work.\n\n5 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nSuppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.",
     "description_origin": "portal",
-    "detail_url": "https://xms-portal.com/xms/distribution/show/1515744?backToItem=&initialLoad=&tab=&_xmscs=cfe1665025edcaa131e82ffd358e68a1ca1e6733dfaa804f7c9bad832119591e08e31146935554d0",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1515744",
     "accepted_at": "2026-12-11T15:33:07.104Z",
-    "scraped_at": "2026-12-11T15:33:07.104Z",
+    "scraped_at": "2026-12-11T15:55:08.353Z",
     "attachments": [
       {
         "filename": "DfE Attributes 2025.xls",
         "url": "https://xms-portal.com/xms/distribution/viewAttachment/145117?attachmentClass=ItemAttachment",
-        "localPath": "/Users/robarnold/harvester/data/attachments/000B A077 _ 1/DfE Attributes 2025.xls",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A077 _ 1/DfE Attributes 2025-3.xls",
         "downloaded": true,
         "httpContentTypeRaw": "application/vnd.ms-excel",
         "declaredMimeType": "application/vnd.ms-excel",
@@ -38,7 +38,7 @@
         "contentBytes": 67584,
         "contentTypeAgreement": "match",
         "contentProvenanceComplete": true,
-        "contentProvenanceRecordedAt": "2026-12-11T15:33:07.235Z"
+        "contentProvenanceRecordedAt": "2026-12-11T15:55:08.402Z"
       }
     ]
   },
@@ -64227,6 +64227,33 @@
         "contentProvenanceRecordedAt": null
       }
     ]
+  },
+  {
+    "item_id": "prism:OR126571",
+    "source": "prism",
+    "source_ref": "OR126571",
+    "source_revision": null,
+    "job_id": "OR126571",
+    "job_title": "ASC - Service Manager - Hospital Discharge Pilot (MG6) - Social Care Qualified",
+    "client": "Bromley Council",
+    "procurer": "Nikki Gage",
+    "working_address": "Churchill Court, 2 Westmoreland Road, Bromley, Kent, BR1 1AS , United Kingdom",
+    "city": "Bromley",
+    "postcode": "BR1 1AS",
+    "start_date": "2027-01-04",
+    "end_date": "",
+    "pay_from": "295.00",
+    "pay_to": "400.00",
+    "pay_type": "per day",
+    "ir35": "Inside",
+    "ir35_note": "None",
+    "description": "Locum Opportunity\n\nInterim Service Manager - Hospital Discharge Pilot\n\n£400 per day (Umbrella/LTD)\n\nWe are seeking an experienced interim Service Manager to lead the operational delivery of our Hospital Social Work Pilot.\n\nThis is a high-profile role working across acute hospital settings to support safe and timely hospital discharge, reduce delays, and ensure residents receive the right support at the earliest opportunity. You will lead a dedicated social work team, work closely with NHS partners, and provide day-to-day operational oversight of performance, risk and service delivery.\n\nCandidates should demonstrate:\n\nSignificant management experience within Adult Social Care.\nA strong understanding of hospital discharge, rehabilitation and reablement pathways.\nExperience managing multidisciplinary teams and complex operational services.\nThe ability to build effective relationships with NHS partners and senior stakeholders.\nA track record of delivering service improvements and performance outcomes.\n\nThis role would suit an experienced interim manager who can quickly establish credibility, provide visible leadership, and support the continued development of this important service.",
+    "raw_portal_description": "Locum Opportunity\n\nInterim Service Manager - Hospital Discharge Pilot\n\n£400 per day (Umbrella/LTD)\n\nWe are seeking an experienced interim Service Manager to lead the operational delivery of our Hospital Social Work Pilot.\n\nThis is a high-profile role working across acute hospital settings to support safe and timely hospital discharge, reduce delays, and ensure residents receive the right support at the earliest opportunity. You will lead a dedicated social work team, work closely with NHS partners, and provide day-to-day operational oversight of performance, risk and service delivery.\n\nCandidates should demonstrate:\n\nSignificant management experience within Adult Social Care.\nA strong understanding of hospital discharge, rehabilitation and reablement pathways.\nExperience managing multidisciplinary teams and complex operational services.\nThe ability to build effective relationships with NHS partners and senior stakeholders.\nA track record of delivering service improvements and performance outcomes.\n\nThis role would suit an experienced interim manager who can quickly establish credibility, provide visible leadership, and support the continued development of this important service.",
+    "description_origin": "portal",
+    "detail_url": "https://prism.workforce.teammatrix.com/MatrixWorkforce/Order?Tab=0&GUID=f1ce1dbe-d7d2-4952-a48d-7ecc95f33400",
+    "accepted_at": null,
+    "scraped_at": "2026-12-11T16:16:48.199Z",
+    "attachments": []
   },
   {
     "item_id": "prism:OR126525",
