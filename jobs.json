@@ -21,14 +21,14 @@
     "description": "Looking for experienced / senior social worker with experience working with disabled children\n\n3 days per week\n\n\n\n5 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nSuppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further",
     "raw_portal_description": "Looking for experienced / senior social worker with experience working with disabled children\n\n3 days per week\n\n\n\n5 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nSuppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further",
     "description_origin": "portal",
-    "detail_url": "https://xms-portal.com/xms/distribution/show/1516494?backToItem=&initialLoad=&tab=&_xmscs=e431ed3c492994cebc24d9cc54ebf839a57facb77a395f2591fbf28c4d34f55d1fb58a989f73fcec",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1516494",
     "accepted_at": "2026-12-15T10:33:42.332Z",
-    "scraped_at": "2026-12-15T10:33:42.332Z",
+    "scraped_at": "2026-12-15T10:45:16.888Z",
     "attachments": [
       {
         "filename": "DfE Attributes 2025.xls",
         "url": "https://xms-portal.com/xms/distribution/viewAttachment/145333?attachmentClass=ItemAttachment",
-        "localPath": "/Users/robarnold/harvester/data/attachments/000B A4BD _ 1/DfE Attributes 2025.xls",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A4BD _ 1/DfE Attributes 2025-2.xls",
         "downloaded": true,
         "httpContentTypeRaw": "application/vnd.ms-excel",
         "declaredMimeType": "application/vnd.ms-excel",
@@ -38,7 +38,7 @@
         "contentBytes": 67584,
         "contentTypeAgreement": "match",
         "contentProvenanceComplete": true,
-        "contentProvenanceRecordedAt": "2026-12-15T10:33:42.415Z"
+        "contentProvenanceRecordedAt": "2026-12-15T10:45:16.934Z"
       }
     ]
   },
@@ -64499,6 +64499,33 @@
         "contentProvenanceRecordedAt": null
       }
     ]
+  },
+  {
+    "item_id": "prism:OR126785",
+    "source": "prism",
+    "source_ref": "OR126785",
+    "source_revision": null,
+    "job_id": "OR126785",
+    "job_title": "Consultant Social Worker (Childrens) (Grade 10) - Social Care Qualified",
+    "client": "Somerset Council",
+    "procurer": "Jessica Fry",
+    "working_address": "King Square, Bridgwater, Somerset, TA6 3AR, United Kingdom",
+    "city": "Bridgwater",
+    "postcode": "TA6 3AR",
+    "start_date": "2027-01-11",
+    "end_date": "",
+    "pay_from": "29.98",
+    "pay_to": "41.00",
+    "pay_type": "per hour",
+    "ir35": "Inside",
+    "ir35_note": "None",
+    "description": "Role Purpose\n\nWe’re looking for a passionate, qualified social worker to join our West Duty and Response team, where you will be able to make a positive difference in the lives of children and young people.\n\nYou’ll be working with families and colleagues to ensure the safeguarding and welfare of children throughout our communities. You’ll be responsible for assessing needs, planning interventions and delivering support to those in need. You will be working collaboratively with  multi agency partnerships and other Qualified Social Workers, working in accordance with Social Care England’s professional standards.\n\nYour role will enable children and young people to thrive in safe, stable and nurturing environments. You will have the opportunity to genuinely connect with the wonderful young people in our care and see the positive impact your work makes on their lives.\n\nThis role will be based from our Sedgemoor office in Bridgwater, whilst also working from County Hall in Taunton, covering the region of Bridgwater, Taunton and West Somerset.\n\nKey responsibilities\n\nMake ongoing assessments of risk and needs for vulnerable children and their families.\nResponsible for a caseload of varying complexity.\nConduct risk assessments to ensure children and young people are protected.\nDeliver evidence based interventions in response to identified needs.\nUndertake statutory and best practice reviews, ensuring compliance with relevant legislation.\n\nWhat you’ll bring\n\nRecognised social care qualification, and registration with Social Care England.\nRelevant multi-disciplinary social care experience.\nEvidence of partnership working with other agencies.\nKnowledge and understanding of social care practice as defined by Social Care England guidelines.",
+    "raw_portal_description": "Role Purpose\n\nWe’re looking for a passionate, qualified social worker to join our West Duty and Response team, where you will be able to make a positive difference in the lives of children and young people.\n\nYou’ll be working with families and colleagues to ensure the safeguarding and welfare of children throughout our communities. You’ll be responsible for assessing needs, planning interventions and delivering support to those in need. You will be working collaboratively with  multi agency partnerships and other Qualified Social Workers, working in accordance with Social Care England’s professional standards.\n\nYour role will enable children and young people to thrive in safe, stable and nurturing environments. You will have the opportunity to genuinely connect with the wonderful young people in our care and see the positive impact your work makes on their lives.\n\nThis role will be based from our Sedgemoor office in Bridgwater, whilst also working from County Hall in Taunton, covering the region of Bridgwater, Taunton and West Somerset.\n\nKey responsibilities\n\nMake ongoing assessments of risk and needs for vulnerable children and their families.\nResponsible for a caseload of varying complexity.\nConduct risk assessments to ensure children and young people are protected.\nDeliver evidence based interventions in response to identified needs.\nUndertake statutory and best practice reviews, ensuring compliance with relevant legislation.\n\nWhat you’ll bring\n\nRecognised social care qualification, and registration with Social Care England.\nRelevant multi-disciplinary social care experience.\nEvidence of partnership working with other agencies.\nKnowledge and understanding of social care practice as defined by Social Care England guidelines.",
+    "description_origin": "portal",
+    "detail_url": "https://prism.workforce.teammatrix.com/MatrixWorkforce/Order?Tab=0&GUID=3c94a74b-5b7e-4094-9299-ea30fa25eac1",
+    "accepted_at": null,
+    "scraped_at": "2026-12-15T10:51:56.186Z",
+    "attachments": []
   },
   {
     "item_id": "prism:OR126778",
