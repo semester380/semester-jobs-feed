@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "comensura:5312070",
+    "source": "comensura",
+    "source_ref": "5312070",
+    "source_revision": null,
+    "job_id": "5312070",
+    "job_title": "Personal Advisor (Jajb4326 - G7) (Social and Healthcare Qualified)",
+    "client": "Cheshire East Council",
+    "procurer": null,
+    "working_address": "Delamere Street, Crewe, Cheshire, CW1 2JZ",
+    "city": "Crewe",
+    "postcode": "CW1 2JZ",
+    "start_date": "2026-12-21",
+    "end_date": "2027-03-14",
+    "pay_from": "20.28",
+    "pay_to": "20.28",
+    "pay_type": "per hour",
+    "ir35": null,
+    "ir35_note": null,
+    "description": "A Recruitment Request number is required for all Orders, please state here: RWR for 3 positions is 20757.\n4 positions to cover sickness and placement cover. Initially for 12 weeks, however positions could be ended sooner or extended, dependant on when people return to work.\nPlease confirm which DBS is required for this role.\n5. Enhanced – including barred:\nc. Both children’s and adults\nThis information is required for all Orders.\nIf you are unsure please refer to the GOV.UK website:\nFind out which DBS check is right for your employee - GOV.UK (www.gov.uk)",
+    "raw_portal_description": "A Recruitment Request number is required for all Orders, please state here: RWR for 3 positions is 20757.\n4 positions to cover sickness and placement cover. Initially for 12 weeks, however positions could be ended sooner or extended, dependant on when people return to work.\nPlease confirm which DBS is required for this role.\n5. Enhanced – including barred:\nc. Both children’s and adults\nThis information is required for all Orders.\nIf you are unsure please refer to the GOV.UK website:\nFind out which DBS check is right for your employee - GOV.UK (www.gov.uk)",
+    "description_origin": "portal",
+    "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
+    "accepted_at": "2026-12-16T11:36:18.884Z",
+    "scraped_at": "2026-12-16T11:36:18.884Z",
+    "attachments": [
+      {
+        "filename": "JAJB4326 - Personal Advisor - JD and PS.pdf",
+        "url": "https://uk.comensura.net/cnet5/Suppliers/Api/Files/Orders/5312070/File/228948",
+        "localPath": "/Users/robarnold/harvester/data/attachments/comensura-5312070/228948-d92c0d92c534ce326b24a393fa46414adc89f6f0cc28daedacf29d13523c031b.source",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/octet-stream",
+        "declaredMimeType": "application/octet-stream",
+        "detectedMimeType": "application/pdf",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "d92c0d92c534ce326b24a393fa46414adc89f6f0cc28daedacf29d13523c031b",
+        "contentBytes": 220507,
+        "contentTypeAgreement": "generic-compatible",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-16T11:36:19.141Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B A5F7 / 1",
     "source": "xms",
     "source_ref": "000B A5F7 / 1",
