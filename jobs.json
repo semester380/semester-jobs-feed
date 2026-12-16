@@ -64617,6 +64617,33 @@
     ]
   },
   {
+    "item_id": "prism:OR127007",
+    "source": "prism",
+    "source_ref": "OR127007",
+    "source_revision": null,
+    "job_id": "OR127007",
+    "job_title": "CSW - Senior Social Worker / Advanced Practitioner - Fostering (Grade J) - Social Care Qualified",
+    "client": "Barnet Council",
+    "procurer": "Andrew Nicolaou",
+    "working_address": "2 Bristol Avenue, Colindale, London, London, NW9 4EW, United Kingdom",
+    "city": "Colindale",
+    "postcode": "NW9 4EW",
+    "start_date": "2027-01-06",
+    "end_date": "",
+    "pay_from": "27.32",
+    "pay_to": "37.54",
+    "pay_type": "per hour",
+    "ir35": "Inside",
+    "ir35_note": "Hybrid working - at least once per week in the office.\nmust have 3 years post qualifying experience",
+    "description": "this is a senior SW role not an AP.\n\nCandidate must have experience of working as a Supervising Social Worker",
+    "raw_portal_description": "this is a senior SW role not an AP.\n\nCandidate must have experience of working as a Supervising Social Worker",
+    "description_origin": "portal",
+    "detail_url": "https://prism.workforce.teammatrix.com/MatrixWorkforce/Order?Tab=0&GUID=d2e19062-d53f-4394-bde5-4f1f99142b27",
+    "accepted_at": null,
+    "scraped_at": "2026-12-16T11:07:59.657Z",
+    "attachments": []
+  },
+  {
     "item_id": "prism:OR126997",
     "source": "prism",
     "source_ref": "OR126997",
@@ -64640,7 +64667,7 @@
     "description_origin": "portal",
     "detail_url": "https://prism.workforce.teammatrix.com/MatrixWorkforce/Order?Tab=0&GUID=ffb872d1-ae0a-47bb-bfab-5ee67aa4b4aa",
     "accepted_at": null,
-    "scraped_at": "2026-12-16T10:36:45.410Z",
+    "scraped_at": "2026-12-16T10:58:25.972Z",
     "attachments": []
   },
   {
