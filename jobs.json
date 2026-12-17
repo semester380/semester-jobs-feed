@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "comensura:5312074",
+    "source": "comensura",
+    "source_ref": "5312074",
+    "source_revision": null,
+    "job_id": "5312074",
+    "job_title": "Team Manager (Jajb4033-G11) (Social and Healthcare Qualified)",
+    "client": "Cheshire East Council",
+    "procurer": null,
+    "working_address": "Floor 1, Macclesfield Town Hall, SK10 1EA",
+    "city": "Macclesfield Town Hall",
+    "postcode": "SK10 1EA",
+    "start_date": "2026-12-09",
+    "end_date": "2027-04-30",
+    "pay_from": "45.00",
+    "pay_to": "45.00",
+    "pay_type": "per hour",
+    "ir35": null,
+    "ir35_note": null,
+    "description": "A Recruitment Request number is required for all Orders, please state here: 20667\nTeam the role is for: Team manager Family help Children with disabilities\nThe Children with Disabilities Team supports children and young people with a wide range of physical disabilities, learning disabilities, complex health needs and life-limiting conditions. We are committed to ensuring that disabled children receive the right support at the right time, enabling them to achieve the best possible outcomes and reach their full potential. Our family support workers provide support throughout a child's journey, undertaking a broad range of statutory responsibilities including assessments, planning, To promote consistency and build meaningful relationships, we try and reduce movement for the children between teams as their needs change, allowing workers to remain involved with children and families over time.\nThis is an exciting opportunity to join a team that is evolving and developing its offer to children and families across Cheshire East. Alongside statutory social work, permanent social workers undertake assessments for overnight respite services, short breaks and Direct Payments, helping families access practical support that makes a real difference to everyday life. We are proud of our positive learning culture and are keen to hear from social workers who are passionate about supporting disabled children, whether they already have experience within Children with Disabilities services or are looking to develop specialist skills in this area. If you are committed to relationship-based practice, achieving the best outcomes for children and working within a supportive and ambitious team, we would love to hear from you.\nPlease confirm which DBS is required for this role.\n(Delete the lines which are not applicable and leave the option that is required)\n5. Enhanced – including barred:\nc. Both children’s and adults\nThis information is required for all Orders.\nIf you are unsure please refer to the GOV.UK website:\nFind out which DBS check is right for your employee - GOV.UK (www.gov.uk)",
+    "raw_portal_description": "A Recruitment Request number is required for all Orders, please state here: 20667\nTeam the role is for: Team manager Family help Children with disabilities\nThe Children with Disabilities Team supports children and young people with a wide range of physical disabilities, learning disabilities, complex health needs and life-limiting conditions. We are committed to ensuring that disabled children receive the right support at the right time, enabling them to achieve the best possible outcomes and reach their full potential. Our family support workers provide support throughout a child's journey, undertaking a broad range of statutory responsibilities including assessments, planning, To promote consistency and build meaningful relationships, we try and reduce movement for the children between teams as their needs change, allowing workers to remain involved with children and families over time.\nThis is an exciting opportunity to join a team that is evolving and developing its offer to children and families across Cheshire East. Alongside statutory social work, permanent social workers undertake assessments for overnight respite services, short breaks and Direct Payments, helping families access practical support that makes a real difference to everyday life. We are proud of our positive learning culture and are keen to hear from social workers who are passionate about supporting disabled children, whether they already have experience within Children with Disabilities services or are looking to develop specialist skills in this area. If you are committed to relationship-based practice, achieving the best outcomes for children and working within a supportive and ambitious team, we would love to hear from you.\nPlease confirm which DBS is required for this role.\n(Delete the lines which are not applicable and leave the option that is required)\n5. Enhanced – including barred:\nc. Both children’s and adults\nThis information is required for all Orders.\nIf you are unsure please refer to the GOV.UK website:\nFind out which DBS check is right for your employee - GOV.UK (www.gov.uk)",
+    "description_origin": "portal",
+    "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
+    "accepted_at": "2026-12-17T14:59:36.699Z",
+    "scraped_at": "2026-12-17T14:59:36.699Z",
+    "attachments": [
+      {
+        "filename": "JAJB4033 - Team Manager - JD and PS.pdf",
+        "url": "https://uk.comensura.net/cnet5/Suppliers/Api/Files/Orders/5312074/File/228951",
+        "localPath": "/Users/robarnold/harvester/data/attachments/comensura-5312074/228951-9f0817e6ce12de45cbb22c78529e85f9e71919493b963fc94003034972a89419.source",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/octet-stream",
+        "declaredMimeType": "application/octet-stream",
+        "detectedMimeType": "application/pdf",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "9f0817e6ce12de45cbb22c78529e85f9e71919493b963fc94003034972a89419",
+        "contentBytes": 292076,
+        "contentTypeAgreement": "generic-compatible",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-17T14:59:37.737Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B A1A4 / 1",
     "source": "xms",
     "source_ref": "000B A1A4 / 1",
