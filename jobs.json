@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B A7C6 / 1",
+    "source": "xms",
+    "source_ref": "000B A7C6 / 1",
+    "source_revision": null,
+    "job_id": "000B A7C6 / 1",
+    "job_title": "Adults Social Worker Level 2",
+    "client": "SCC_Hiring, Sheffield City Council",
+    "procurer": null,
+    "working_address": "The Longley Centre, Norwood Grange Road, Sheffield, , S5 7JT",
+    "city": "Sheffield",
+    "postcode": "S5 7JT",
+    "start_date": "2027-01-04",
+    "end_date": "2027-03-08",
+    "pay_from": "30",
+    "pay_to": "30",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "Social Worker - Forensic Mental Health Team\n\nWe are looking for an experienced and qualified Social Worker to join our Forensic Mental Health Team in a supportive role working alongside specialist forensic practitioners. This is an excellent opportunity for a social worker with a mental health background to gain experience within a highly specialised service, supporting adults with complex needs across health, social care and safeguarding functions.\n\nWhilst based within the Forensic Social Work Team, this is not a dedicated Forensic Social Worker position and does not require previous forensic social work experience. The successful candidate will provide support across a range of statutory social work responsibilities and multidisciplinary team activities.\n\nKey Responsibilities:\n\nProviding duty cover and responding to referrals, enquiries and emerging issues.\nUndertaking social care reviews and Care Act assessments.\nAttending multidisciplinary meetings, tribunals, reviews and other professional forums.\nPreparing high-quality reports, including social circumstances reports.\nManaging safeguarding concerns and undertaking Section 42 enquiries where required.\nSupporting Social Supervisors with complex cases and care planning activities.\nUndertaking Mental Capacity Act assessments and contributing to best interest decisions.\nCompleting Section 117 aftercare assessments and attending associated meetings.\nProviding occasional cover for Social Supervision visits with conditionally discharged patients.\nMaintaining accurate case records and ensuring statutory responsibilities are fulfilled.\n\nRequirements:\n\nQualified Social Worker with Social Work England registration.\nExperience within Mental Health Social Work.\nGood knowledge of the Care Act, Mental Capacity Act, safeguarding legislation and statutory social work duties.\nStrong assessment, report writing and communication skills.\nAbility to work effectively as part of a multidisciplinary team.\n\nThis role offers the opportunity to develop specialist knowledge within a forensic mental health setting while contributing to the delivery of high-quality social work support and safeguarding practice",
+    "raw_portal_description": "Social Worker - Forensic Mental Health Team\n\nWe are looking for an experienced and qualified Social Worker to join our Forensic Mental Health Team in a supportive role working alongside specialist forensic practitioners. This is an excellent opportunity for a social worker with a mental health background to gain experience within a highly specialised service, supporting adults with complex needs across health, social care and safeguarding functions.\n\nWhilst based within the Forensic Social Work Team, this is not a dedicated Forensic Social Worker position and does not require previous forensic social work experience. The successful candidate will provide support across a range of statutory social work responsibilities and multidisciplinary team activities.\n\nKey Responsibilities:\n\nProviding duty cover and responding to referrals, enquiries and emerging issues.\nUndertaking social care reviews and Care Act assessments.\nAttending multidisciplinary meetings, tribunals, reviews and other professional forums.\nPreparing high-quality reports, including social circumstances reports.\nManaging safeguarding concerns and undertaking Section 42 enquiries where required.\nSupporting Social Supervisors with complex cases and care planning activities.\nUndertaking Mental Capacity Act assessments and contributing to best interest decisions.\nCompleting Section 117 aftercare assessments and attending associated meetings.\nProviding occasional cover for Social Supervision visits with conditionally discharged patients.\nMaintaining accurate case records and ensuring statutory responsibilities are fulfilled.\n\nRequirements:\n\nQualified Social Worker with Social Work England registration.\nExperience within Mental Health Social Work.\nGood knowledge of the Care Act, Mental Capacity Act, safeguarding legislation and statutory social work duties.\nStrong assessment, report writing and communication skills.\nAbility to work effectively as part of a multidisciplinary team.\n\nThis role offers the opportunity to develop specialist knowledge within a forensic mental health setting while contributing to the delivery of high-quality social work support and safeguarding practice",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1517553?backToItem=&initialLoad=&tab=&_xmscs=086c37368d45cd5109b774703ab543251639b4f44d878c24b734895d8dbbab38d6278c267a0ec143",
+    "accepted_at": "2026-12-17T09:08:46.761Z",
+    "scraped_at": "2026-12-17T08:49:42.726Z",
+    "attachments": [
+      {
+        "filename": "The FSW team and role of agency staff (1) (1).docx",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145513?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A7C6 _ 1/The FSW team and role of agency staff (1) (1).docx",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "declaredMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "detectedMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "ff80d41b7fea9944229af58812044a28f869bad317a29a1d76e46b3a854e4811",
+        "contentBytes": 18562,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-17T08:49:42.773Z"
+      }
+    ]
+  },
+  {
     "item_id": "comensura:5312414",
     "source": "comensura",
     "source_ref": "5312414",
@@ -64956,49 +64999,6 @@
         "contentTypeAgreement": null,
         "contentProvenanceComplete": null,
         "contentProvenanceRecordedAt": null
-      }
-    ]
-  },
-  {
-    "item_id": "000B A7C6 / 1",
-    "source": "xms",
-    "source_ref": "000B A7C6 / 1",
-    "source_revision": null,
-    "job_id": "000B A7C6 / 1",
-    "job_title": "Adults Social Worker Level 2",
-    "client": "SCC_Hiring, Sheffield City Council",
-    "procurer": null,
-    "working_address": "The Longley Centre, Norwood Grange Road, Sheffield, , S5 7JT",
-    "city": "Sheffield",
-    "postcode": "S5 7JT",
-    "start_date": "2027-01-04",
-    "end_date": "2027-03-08",
-    "pay_from": "30",
-    "pay_to": "30",
-    "pay_type": "per hour",
-    "ir35": "Yes",
-    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
-    "description": "Social Worker - Forensic Mental Health Team\n\nWe are looking for an experienced and qualified Social Worker to join our Forensic Mental Health Team in a supportive role working alongside specialist forensic practitioners. This is an excellent opportunity for a social worker with a mental health background to gain experience within a highly specialised service, supporting adults with complex needs across health, social care and safeguarding functions.\n\nWhilst based within the Forensic Social Work Team, this is not a dedicated Forensic Social Worker position and does not require previous forensic social work experience. The successful candidate will provide support across a range of statutory social work responsibilities and multidisciplinary team activities.\n\nKey Responsibilities:\n\nProviding duty cover and responding to referrals, enquiries and emerging issues.\nUndertaking social care reviews and Care Act assessments.\nAttending multidisciplinary meetings, tribunals, reviews and other professional forums.\nPreparing high-quality reports, including social circumstances reports.\nManaging safeguarding concerns and undertaking Section 42 enquiries where required.\nSupporting Social Supervisors with complex cases and care planning activities.\nUndertaking Mental Capacity Act assessments and contributing to best interest decisions.\nCompleting Section 117 aftercare assessments and attending associated meetings.\nProviding occasional cover for Social Supervision visits with conditionally discharged patients.\nMaintaining accurate case records and ensuring statutory responsibilities are fulfilled.\n\nRequirements:\n\nQualified Social Worker with Social Work England registration.\nExperience within Mental Health Social Work.\nGood knowledge of the Care Act, Mental Capacity Act, safeguarding legislation and statutory social work duties.\nStrong assessment, report writing and communication skills.\nAbility to work effectively as part of a multidisciplinary team.\n\nThis role offers the opportunity to develop specialist knowledge within a forensic mental health setting while contributing to the delivery of high-quality social work support and safeguarding practice",
-    "raw_portal_description": "Social Worker - Forensic Mental Health Team\n\nWe are looking for an experienced and qualified Social Worker to join our Forensic Mental Health Team in a supportive role working alongside specialist forensic practitioners. This is an excellent opportunity for a social worker with a mental health background to gain experience within a highly specialised service, supporting adults with complex needs across health, social care and safeguarding functions.\n\nWhilst based within the Forensic Social Work Team, this is not a dedicated Forensic Social Worker position and does not require previous forensic social work experience. The successful candidate will provide support across a range of statutory social work responsibilities and multidisciplinary team activities.\n\nKey Responsibilities:\n\nProviding duty cover and responding to referrals, enquiries and emerging issues.\nUndertaking social care reviews and Care Act assessments.\nAttending multidisciplinary meetings, tribunals, reviews and other professional forums.\nPreparing high-quality reports, including social circumstances reports.\nManaging safeguarding concerns and undertaking Section 42 enquiries where required.\nSupporting Social Supervisors with complex cases and care planning activities.\nUndertaking Mental Capacity Act assessments and contributing to best interest decisions.\nCompleting Section 117 aftercare assessments and attending associated meetings.\nProviding occasional cover for Social Supervision visits with conditionally discharged patients.\nMaintaining accurate case records and ensuring statutory responsibilities are fulfilled.\n\nRequirements:\n\nQualified Social Worker with Social Work England registration.\nExperience within Mental Health Social Work.\nGood knowledge of the Care Act, Mental Capacity Act, safeguarding legislation and statutory social work duties.\nStrong assessment, report writing and communication skills.\nAbility to work effectively as part of a multidisciplinary team.\n\nThis role offers the opportunity to develop specialist knowledge within a forensic mental health setting while contributing to the delivery of high-quality social work support and safeguarding practice",
-    "description_origin": "portal",
-    "detail_url": "https://xms-portal.com/xms/distribution/show/1517553?backToItem=&initialLoad=&tab=&_xmscs=086c37368d45cd5109b774703ab543251639b4f44d878c24b734895d8dbbab38d6278c267a0ec143",
-    "accepted_at": null,
-    "scraped_at": "2026-12-17T08:49:42.726Z",
-    "attachments": [
-      {
-        "filename": "The FSW team and role of agency staff (1) (1).docx",
-        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145513?attachmentClass=ItemAttachment",
-        "localPath": "/Users/robarnold/harvester/data/attachments/000B A7C6 _ 1/The FSW team and role of agency staff (1) (1).docx",
-        "downloaded": true,
-        "httpContentTypeRaw": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-        "declaredMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-        "detectedMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-        "mimeDetectorVersion": "attachment-magic/v1",
-        "contentSha256": "ff80d41b7fea9944229af58812044a28f869bad317a29a1d76e46b3a854e4811",
-        "contentBytes": 18562,
-        "contentTypeAgreement": "match",
-        "contentProvenanceComplete": true,
-        "contentProvenanceRecordedAt": "2026-12-17T08:49:42.773Z"
       }
     ]
   },
