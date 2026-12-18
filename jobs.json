@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B A885 / 1",
+    "source": "xms",
+    "source_ref": "000B A885 / 1",
+    "source_revision": null,
+    "job_id": "000B A885 / 1",
+    "job_title": "Social Care Occupational Therapist",
+    "client": "Kirklees Hiring, Yorkshire Collaboration",
+    "procurer": null,
+    "working_address": "High Street, Huddersfield, Huddersfield, West Yorkshire, HD1 2LE, United Kingdom",
+    "city": "Huddersfield",
+    "postcode": "HD1 2LE",
+    "start_date": "2027-01-04",
+    "end_date": "2027-03-31",
+    "pay_from": "18.44",
+    "pay_to": "18.44",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "The previous agency OT has now left and we require a replacement to start as possible for the last three months of the funding to support a pilot project. We can be flexible on hours and days worked within reason to ensure the work can be met.",
+    "raw_portal_description": "The previous agency OT has now left and we require a replacement to start as possible for the last three months of the funding to support a pilot project. We can be flexible on hours and days worked within reason to ensure the work can be met.",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1518342?backToItem=&initialLoad=&tab=&_xmscs=b460db8baaba9d8b2a699b6d4e9a514b26ec295c95c8baeffc9fe86ee55d2f689612050a18d9b8db",
+    "accepted_at": "2026-12-18T14:17:12.666Z",
+    "scraped_at": "2026-12-18T14:17:12.666Z",
+    "attachments": [
+      {
+        "filename": "Social Care Occupational Therapist.docx",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145547?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A885 _ 1/Social Care Occupational Therapist.docx",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "declaredMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "detectedMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "4cc7d4e1638179bbe2cd9c8ee8ac37815ebee317be3622a83645e85659a70b0b",
+        "contentBytes": 124481,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-18T14:17:12.779Z"
+      }
+    ]
+  },
+  {
     "item_id": "comensura:5312488",
     "source": "comensura",
     "source_ref": "5312488",
