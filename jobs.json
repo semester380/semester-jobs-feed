@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B A9BA / 1",
+    "source": "xms",
+    "source_ref": "000B A9BA / 1",
+    "source_revision": null,
+    "job_id": "000B A9BA / 1",
+    "job_title": "Housing Manager",
+    "client": "Kirklees Hiring, Yorkshire Collaboration",
+    "procurer": "Yorkshire Collaboration",
+    "working_address": "Civic Centre 1, High Street, Huddersfield, West Yorkshire, HD1 2NF, United Kingdom",
+    "city": "Huddersfield",
+    "postcode": "HD1 2NF",
+    "start_date": "2027-01-04",
+    "end_date": "2027-03-31",
+    "pay_from": "22.37",
+    "pay_to": "22.37",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "The role will primarily focus on providing operational management and support to the Older People’s Support Service (OPSS), including Retirement Living schemes and Extra Care Housing, alongside wider housing management responsibilities.\n\nKey responsibilities will include:\n\nProviding day-to-day operational support, guidance and management oversight to staff, including those managing complex cases involving antisocial behaviour, debt, safeguarding, mental health and tenancy-related concerns.\nSupporting the effective management and delivery of services within Retirement Living and Extra Care Housing, ensuring residents receive appropriate support and services are delivered safely and effectively.\nUndertaking formal duties relating to housing legislation, housing fraud, debt management, leaseholders and leasehold services.\nPlanning, coordinating and allocating resources and workloads to meet operational priorities, service demands and business needs.\nWorking collaboratively with Neighbourhood Service Managers, Housing Managers and other service areas to identify issues, improve service delivery and maintain effective working relationships.\nSupporting the monitoring of service performance, ensuring reporting is accurate, up to date and that areas requiring improvement are identified and addressed.\nPreparing clear, professional reports, correspondence and formal complaint responses, ensuring information is accurate and appropriate.\nProviding written and verbal updates to the service area Management Team and Homes and Neighbourhoods Senior Leadership Team when required.\nSupporting service improvements, compliance requirements and the effective management of operational risks, particularly within Retirement Living and Extra Care Housing.\n\nThe successful candidate will need strong housing management experience, good organisational skills and the ability to support staff, manage competing priorities and work collaboratively across services. Experience of managing or supporting older people's housing services.\n\nExperience of managing or supporting older people's housing services would be desirable. The successful candidate will also need to be able to travel between various sites across Kirklees, as the role may require visits to different locations",
+    "raw_portal_description": "The role will primarily focus on providing operational management and support to the Older People’s Support Service (OPSS), including Retirement Living schemes and Extra Care Housing, alongside wider housing management responsibilities.\n\nKey responsibilities will include:\n\nProviding day-to-day operational support, guidance and management oversight to staff, including those managing complex cases involving antisocial behaviour, debt, safeguarding, mental health and tenancy-related concerns.\nSupporting the effective management and delivery of services within Retirement Living and Extra Care Housing, ensuring residents receive appropriate support and services are delivered safely and effectively.\nUndertaking formal duties relating to housing legislation, housing fraud, debt management, leaseholders and leasehold services.\nPlanning, coordinating and allocating resources and workloads to meet operational priorities, service demands and business needs.\nWorking collaboratively with Neighbourhood Service Managers, Housing Managers and other service areas to identify issues, improve service delivery and maintain effective working relationships.\nSupporting the monitoring of service performance, ensuring reporting is accurate, up to date and that areas requiring improvement are identified and addressed.\nPreparing clear, professional reports, correspondence and formal complaint responses, ensuring information is accurate and appropriate.\nProviding written and verbal updates to the service area Management Team and Homes and Neighbourhoods Senior Leadership Team when required.\nSupporting service improvements, compliance requirements and the effective management of operational risks, particularly within Retirement Living and Extra Care Housing.\n\nThe successful candidate will need strong housing management experience, good organisational skills and the ability to support staff, manage competing priorities and work collaboratively across services. Experience of managing or supporting older people's housing services.\n\nExperience of managing or supporting older people's housing services would be desirable. The successful candidate will also need to be able to travel between various sites across Kirklees, as the role may require visits to different locations",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1519192?backToItem=&initialLoad=&tab=&_xmscs=bda0a06cd6fe928b454eedf1f8a6392dd906ab9031adb0781dedb5fb913071a1901e68e74275e3e9",
+    "accepted_at": "2026-12-21T21:15:43.252Z",
+    "scraped_at": "2026-12-21T21:15:43.252Z",
+    "attachments": [
+      {
+        "filename": "Housing Manager.pdf",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145620?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A9BA _ 1/Housing Manager.pdf",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/pdf",
+        "declaredMimeType": "application/pdf",
+        "detectedMimeType": "application/pdf",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "54d21e695715635c7e8811efcbdaf057ada5df26c00b84548a9700c6adc3a531",
+        "contentBytes": 255681,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-21T21:15:43.572Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B A9AE / 1",
     "source": "xms",
     "source_ref": "000B A9AE / 1",
