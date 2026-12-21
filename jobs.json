@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B A9AE / 1",
+    "source": "xms",
+    "source_ref": "000B A9AE / 1",
+    "source_revision": null,
+    "job_id": "000B A9AE / 1",
+    "job_title": "Children's Senior Social Worker [Oldham]",
+    "client": "Oldham Council, GM Collaboration",
+    "procurer": null,
+    "working_address": "George Street, , Oldham, Greater Manchester, OL1 1HD, United Kingdom",
+    "city": "Oldham",
+    "postcode": "OL1 1HD",
+    "start_date": "2027-01-25",
+    "end_date": "2027-07-23",
+    "pay_from": "39",
+    "pay_to": "39",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "Senior Social Worker in the Children with Additional and Complex Need Team, working with Children and Families under Short Breaks, CIN, Child Protection, CLA and Transitions.",
+    "raw_portal_description": "Senior Social Worker in the Children with Additional and Complex Need Team, working with Children and Families under Short Breaks, CIN, Child Protection, CLA and Transitions.",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1519110?backToItem=&initialLoad=&tab=&_xmscs=80cda32375ae86ac95b0a3842ffbb598a45188c94ac964f6eff91706bef1807b0b9e232944fa8168",
+    "accepted_at": "2026-12-21T16:02:34.521Z",
+    "scraped_at": "2026-12-21T16:02:34.521Z",
+    "attachments": [
+      {
+        "filename": "DfE Attributes 2025.xls",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145615?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A9AE _ 1/DfE Attributes 2025.xls",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/vnd.ms-excel",
+        "declaredMimeType": "application/vnd.ms-excel",
+        "detectedMimeType": "application/vnd.ms-excel",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "c0ba7924ef16d9ef828c3c29bd0e23abbf3fbe5936bbd6dabd3eb77ebbdacd18",
+        "contentBytes": 67584,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-21T16:02:34.577Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B A239 / 1",
     "source": "xms",
     "source_ref": "000B A239 / 1",
