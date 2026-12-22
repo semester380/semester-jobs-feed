@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B A4F7 / 1",
+    "source": "xms",
+    "source_ref": "000B A4F7 / 1",
+    "source_revision": null,
+    "job_id": "000B A4F7 / 1",
+    "job_title": "Childrens Social Worker [Tameside MBC]",
+    "client": "Tameside Metropolitan Borough Council, GM Collaboration",
+    "procurer": null,
+    "working_address": "Old Street, Ashton-u-Lyne, Tameside, , OL6 7SG, United Kingdom",
+    "city": "Tameside",
+    "postcode": "OL6 7SG",
+    "start_date": "2027-01-25",
+    "end_date": "2027-03-15",
+    "pay_from": "21.24",
+    "pay_to": "39",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "Tameside Metropolitan Borough Council\n\nTameside Council is seeking an experienced, motivated and committed Interim Fostering Social Worker to join our Fostering Service. This is an exciting opportunity for a skilled practitioner to undertake a dual role, supporting both the assessment of prospective foster carers and the supervision of approved foster carers.\n\nThe successful candidate will play a key role in ensuring children and young people receive safe, stable and nurturing care through the recruitment, assessment, supervision and ongoing development of foster carers.\n\nKey responsibilities will include:\n\nUndertaking comprehensive, analytical and evidence-based fostering assessments, including Form K assessments.\nProviding high-quality supervision, guidance and support to approved foster carers.\nCompleting annual foster carer reviews and contributing to fostering panel processes.\nIdentifying training and development needs to support foster carers in meeting the needs of children in their care.\nWorking collaboratively with children's social workers, fostering colleagues and partner agencies to promote positive outcomes for children.\nEnsuring practice meets fostering regulations, national minimum standards and Tameside's policies and procedures.\nMaintaining accurate, timely and high-quality case records.\n\nWe are looking for someone who:\n\nHas experience in fostering assessments and/or supervising foster carers.\nDemonstrates strong assessment, analytical and report-writing skills.\nCan manage competing priorities and work effectively across assessment and supervision responsibilities.\n\n5 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nSuppliers: Please complete the GM Pledge Compliance Attributes Questions Attachment on the Details tab and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.",
+    "raw_portal_description": "Tameside Metropolitan Borough Council\n\nTameside Council is seeking an experienced, motivated and committed Interim Fostering Social Worker to join our Fostering Service. This is an exciting opportunity for a skilled practitioner to undertake a dual role, supporting both the assessment of prospective foster carers and the supervision of approved foster carers.\n\nThe successful candidate will play a key role in ensuring children and young people receive safe, stable and nurturing care through the recruitment, assessment, supervision and ongoing development of foster carers.\n\nKey responsibilities will include:\n\nUndertaking comprehensive, analytical and evidence-based fostering assessments, including Form K assessments.\nProviding high-quality supervision, guidance and support to approved foster carers.\nCompleting annual foster carer reviews and contributing to fostering panel processes.\nIdentifying training and development needs to support foster carers in meeting the needs of children in their care.\nWorking collaboratively with children's social workers, fostering colleagues and partner agencies to promote positive outcomes for children.\nEnsuring practice meets fostering regulations, national minimum standards and Tameside's policies and procedures.\nMaintaining accurate, timely and high-quality case records.\n\nWe are looking for someone who:\n\nHas experience in fostering assessments and/or supervising foster carers.\nDemonstrates strong assessment, analytical and report-writing skills.\nCan manage competing priorities and work effectively across assessment and supervision responsibilities.\n\n5 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nSuppliers: Please complete the GM Pledge Compliance Attributes Questions Attachment on the Details tab and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1519709?backToItem=&initialLoad=&tab=&_xmscs=60bdfa6bf1eadf4e8b62f12150f9bba924536a21736bcbb13fb7bb8de1136f2523e338f97e001129",
+    "accepted_at": "2026-12-22T15:06:12.891Z",
+    "scraped_at": "2026-12-22T15:06:12.891Z",
+    "attachments": [
+      {
+        "filename": "DfE Attributes 2025.xls",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145340?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A4F7 _ 1/DfE Attributes 2025.xls",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/vnd.ms-excel",
+        "declaredMimeType": "application/vnd.ms-excel",
+        "detectedMimeType": "application/vnd.ms-excel",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "23d6ef54110553d9c31ef0614032734b992da1c7e45d070644f7800ed36333ce",
+        "contentBytes": 67584,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-22T15:06:12.966Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B A1EE / 1",
     "source": "xms",
     "source_ref": "000B A1EE / 1",
@@ -66158,7 +66201,7 @@
     "description_origin": "portal",
     "detail_url": "https://prism.workforce.teammatrix.com/MatrixWorkforce/Order?Tab=0&GUID=60c10234-8d98-453e-a171-3ba27d678b8c",
     "accepted_at": null,
-    "scraped_at": "2026-12-22T14:29:09.884Z",
+    "scraped_at": "2026-12-22T14:39:11.816Z",
     "attachments": []
   },
   {
