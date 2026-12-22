@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B A1EE / 1",
+    "source": "xms",
+    "source_ref": "000B A1EE / 1",
+    "source_revision": null,
+    "job_id": "000B A1EE / 1",
+    "job_title": "Adults Social Worker [Tameside MBC]",
+    "client": "Tameside Metropolitan Borough Council, GM Collaboration",
+    "procurer": null,
+    "working_address": "Crickets Lane, , Ashton Under Lyne, , OL6 6NG, United Kingdom",
+    "city": "Ashton Under Lyne",
+    "postcode": "OL6 6NG",
+    "start_date": "2027-01-25",
+    "end_date": "2027-03-31",
+    "pay_from": "21.24",
+    "pay_to": "35",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "3 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nA very exciting opportunity for a social worker to join us on an integrated urgent care team. To provide a responsive, person-centred social work service to adults experiencing urgent or complex situations that require an immediate social care intervention. Working within a multi-disciplinary Integrated Urgent Care Team, you will support people to remain safe and independent, prevent unnecessary hospital admissions, and facilitate timely discharge from hospital where appropriate.\n\nKey Responsibilities\nUndertake Care Act 2014 assessments and reviews.\nComplete strengths-based assessments and develop outcome-focused support plans.\nCarry out Mental Capacity Assessments and Best Interest Decisions in line with the Mental Capacity Act 2005.\nManage safeguarding enquiries and undertake appropriate risk assessments.\nWork collaboratively with health colleagues, including district nurses, therapists, GPs, hospital staff and community services.\nSupport discharge planning and hospital avoidance initiatives.\nCoordinate services and interventions to minimise crises and maximise independence.\nMaintain accurate and timely case recordings and reports.\nManage a caseload effectively within timescales and statutory requirements.\nParticipate in duty functions and respond to urgent referrals.",
+    "raw_portal_description": "3 years reference, gaps in employment history checked, any relevant quals as per JDPS\n\nA very exciting opportunity for a social worker to join us on an integrated urgent care team. To provide a responsive, person-centred social work service to adults experiencing urgent or complex situations that require an immediate social care intervention. Working within a multi-disciplinary Integrated Urgent Care Team, you will support people to remain safe and independent, prevent unnecessary hospital admissions, and facilitate timely discharge from hospital where appropriate.\n\nKey Responsibilities\nUndertake Care Act 2014 assessments and reviews.\nComplete strengths-based assessments and develop outcome-focused support plans.\nCarry out Mental Capacity Assessments and Best Interest Decisions in line with the Mental Capacity Act 2005.\nManage safeguarding enquiries and undertake appropriate risk assessments.\nWork collaboratively with health colleagues, including district nurses, therapists, GPs, hospital staff and community services.\nSupport discharge planning and hospital avoidance initiatives.\nCoordinate services and interventions to minimise crises and maximise independence.\nMaintain accurate and timely case recordings and reports.\nManage a caseload effectively within timescales and statutory requirements.\nParticipate in duty functions and respond to urgent referrals.",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1519654?backToItem=&initialLoad=&tab=&_xmscs=aa9ecd8b71aa29064887237d42264dd6ca311d55b567e84997fd13fb730e29af02d2563eef0bd394",
+    "accepted_at": "2026-12-22T14:37:13.721Z",
+    "scraped_at": "2026-12-22T14:37:13.721Z",
+    "attachments": [
+      {
+        "filename": "Social Worker Professional Dec 2026.docx",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145204?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A1EE _ 1/Social Worker Professional Dec 2026.docx",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "declaredMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "detectedMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "3daae16acfbb4fff2e6ea60b3423c793d5debec9bed373e7a54b130d6ecb486e",
+        "contentBytes": 644779,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-22T14:37:13.974Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B A7EF / 1",
     "source": "xms",
     "source_ref": "000B A7EF / 1",
@@ -66115,7 +66158,7 @@
     "description_origin": "portal",
     "detail_url": "https://prism.workforce.teammatrix.com/MatrixWorkforce/Order?Tab=0&GUID=60c10234-8d98-453e-a171-3ba27d678b8c",
     "accepted_at": null,
-    "scraped_at": "2026-12-22T14:17:33.347Z",
+    "scraped_at": "2026-12-22T14:29:09.884Z",
     "attachments": []
   },
   {
