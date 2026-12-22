@@ -1,5 +1,48 @@
 [
   {
+    "item_id": "000B A9DF / 1",
+    "source": "xms",
+    "source_ref": "000B A9DF / 1",
+    "source_revision": null,
+    "job_id": "000B A9DF / 1",
+    "job_title": "Children's Advanced Practitioner [Oldham]",
+    "client": "Oldham Council, GM Collaboration",
+    "procurer": null,
+    "working_address": "George Street, , Oldham, Greater Manchester, OL1 1HD, United Kingdom",
+    "city": "Oldham",
+    "postcode": "OL1 1HD",
+    "start_date": "2027-01-04",
+    "end_date": "2027-04-30",
+    "pay_from": "40",
+    "pay_to": "40",
+    "pay_type": "per hour",
+    "ir35": "Yes",
+    "ir35_note": "Following the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.",
+    "description": "Suppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.\n\n\n\nWe are seeking an experienced and confident advanced practitioner in the assessment and intervention service. This will be to support the team manager in the operational management of the team. The advanced practitioner role is to support with performance, quality of the service. This is a progressive opportunity to enhance and build management skills while continuing to work with children and families.\n\nThe advanced practitioner will-\n\n-Case hold and work with families under CIN interventions and progress to closure or escalate to ICPCC/PLO/Court.\n\n-Be able to produce relevant court work-initial SWET statements/S7/S37.\n\n-Support ASYE and Apprentice social workers, offering reflective supervision and support with cases. This will include observations and feedback to assist continued professional development.\n\n-Offer group reflective supervision for the team.\n\n-Drive quality and performance through data, dip samples, feedback, sessions and guidance.\n\n-Under the oversight of a team manager will chair strategy meetings and quality assure assessments and CIN plans.\n\nSuppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.\n\n\n\nFlexibility:\n-Hybrid working and working from home is supported as long as work is completed.\n- Expectation to be in the office for duty.",
+    "raw_portal_description": "Suppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.\n\n\n\nWe are seeking an experienced and confident advanced practitioner in the assessment and intervention service. This will be to support the team manager in the operational management of the team. The advanced practitioner role is to support with performance, quality of the service. This is a progressive opportunity to enhance and build management skills while continuing to work with children and families.\n\nThe advanced practitioner will-\n\n-Case hold and work with families under CIN interventions and progress to closure or escalate to ICPCC/PLO/Court.\n\n-Be able to produce relevant court work-initial SWET statements/S7/S37.\n\n-Support ASYE and Apprentice social workers, offering reflective supervision and support with cases. This will include observations and feedback to assist continued professional development.\n\n-Offer group reflective supervision for the team.\n\n-Drive quality and performance through data, dip samples, feedback, sessions and guidance.\n\n-Under the oversight of a team manager will chair strategy meetings and quality assure assessments and CIN plans.\n\nSuppliers: Please complete the DfE Recommendation Compliance Questions and add the file to the Candidate record before Submission. If the Candidate does not pass these questions, the application will not be taken further.\n\n\n\nFlexibility:\n-Hybrid working and working from home is supported as long as work is completed.\n- Expectation to be in the office for duty.",
+    "description_origin": "portal",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1519460?backToItem=&initialLoad=&tab=&_xmscs=e0864b841c0e13a7de6c06dd9f1d35040597e23416b1573bd93f4ea7c237345c7a1709d7b3c55da6",
+    "accepted_at": "2026-12-22T11:48:13.533Z",
+    "scraped_at": "2026-12-22T11:48:13.533Z",
+    "attachments": [
+      {
+        "filename": "DfE Attributes 2025.xls",
+        "url": "https://xms-portal.com/xms/distribution/viewAttachment/145630?attachmentClass=ItemAttachment",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B A9DF _ 1/DfE Attributes 2025.xls",
+        "downloaded": true,
+        "httpContentTypeRaw": "application/vnd.ms-excel",
+        "declaredMimeType": "application/vnd.ms-excel",
+        "detectedMimeType": "application/vnd.ms-excel",
+        "mimeDetectorVersion": "attachment-magic/v1",
+        "contentSha256": "5989b482b60f92cab0a02a012f4a036ed313aaed1f3e981ee72e6850bd035273",
+        "contentBytes": 67584,
+        "contentTypeAgreement": "match",
+        "contentProvenanceComplete": true,
+        "contentProvenanceRecordedAt": "2026-12-22T11:48:13.589Z"
+      }
+    ]
+  },
+  {
     "item_id": "000B 9410 / 1",
     "source": "xms",
     "source_ref": "000B 9410 / 1",
@@ -21,14 +64,14 @@
     "description": "Job title: Customer Service Assistant - Heaton Park\nClient: Manchester City Council, GM Collaboration\nLocation: The Farm Centre, Heaton Park, Manchester, Lancashire, M25 2SW, United Kingdom\nStart date: Wed 23/12/2026\nEnd date: Fri 12/03/2027\nPay: 13.45-13.45 per per hour\nIR35: Yes\nFollowing the changes to IR35 Legislation (effective 6th April 2021) Personal Services Companies (PSCs) Inside IR35, will be subject to employment taxes before we pay them and Reed will need to pay HMRC Employers National Insurance Contributions and the Apprenticeship Levy, regardless of whether the organisation is Public or Private. Unless this field is checked, the Tax Status PSC will not be available.\n\n(Description not provided in the portal listing — fields above are the only available context for this role.)",
     "raw_portal_description": null,
     "description_origin": "synthetic",
-    "detail_url": "https://xms-portal.com/xms/distribution/show/1519418?backToItem=&initialLoad=&tab=&_xmscs=0b939eab704ae4c267ad530d3c0b77bbb4b31ae2c129e842852227b72d1342fa65263124adb852fc",
+    "detail_url": "https://xms-portal.com/xms/distribution/show/1519418",
     "accepted_at": "2026-12-22T11:02:20.749Z",
-    "scraped_at": "2026-12-22T11:02:20.749Z",
+    "scraped_at": "2026-12-22T11:25:04.807Z",
     "attachments": [
       {
         "filename": "Customer Service Assistant - Heaton Park.docx",
         "url": "https://xms-portal.com/xms/distribution/viewAttachment/144485?attachmentClass=ItemAttachment",
-        "localPath": "/Users/robarnold/harvester/data/attachments/000B 9410 _ 1/Customer Service Assistant - Heaton Park.docx",
+        "localPath": "/Users/robarnold/harvester/data/attachments/000B 9410 _ 1/Customer Service Assistant - Heaton Park-3.docx",
         "downloaded": true,
         "httpContentTypeRaw": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
         "declaredMimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
@@ -38,7 +81,7 @@
         "contentBytes": 2974932,
         "contentTypeAgreement": "match",
         "contentProvenanceComplete": true,
-        "contentProvenanceRecordedAt": "2026-12-22T11:02:21.633Z"
+        "contentProvenanceRecordedAt": "2026-12-22T11:25:05.464Z"
       }
     ]
   },
