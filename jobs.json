@@ -34964,8 +34964,8 @@
     "working_address": "70702S01, Ferryhill One Point Hub, Ferryhill, Durham, DL17 8AN",
     "city": "Durham",
     "postcode": "DL17 8AN",
-    "start_date": "2026-09-28",
-    "end_date": "2026-12-20",
+    "start_date": "2026-12-30",
+    "end_date": "2027-03-23",
     "pay_from": "35.45",
     "pay_to": "35.45",
     "pay_type": "per hour",
@@ -34976,7 +34976,7 @@
     "description_origin": "portal",
     "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
     "accepted_at": "2026-07-17T15:16:31.909Z",
-    "scraped_at": "2026-09-15T22:24:26.744Z",
+    "scraped_at": "2026-12-30T14:38:52.679Z",
     "attachments": []
   },
   {
