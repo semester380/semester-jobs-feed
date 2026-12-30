@@ -8401,8 +8401,8 @@
     "working_address": "Floor ground, One Point Bishop Auckland Hub, DL14 6QW",
     "city": "One Point Bishop Auckland Hub",
     "postcode": "DL14 6QW",
-    "start_date": "2026-09-20",
-    "end_date": "2026-12-12",
+    "start_date": "2026-12-30",
+    "end_date": "2027-03-23",
     "pay_from": "37.66",
     "pay_to": "37.66",
     "pay_type": "per hour",
@@ -8413,7 +8413,7 @@
     "description_origin": "portal",
     "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
     "accepted_at": "2026-11-18T16:23:16.413Z",
-    "scraped_at": "2026-11-18T16:23:16.413Z",
+    "scraped_at": "2026-12-30T14:41:46.841Z",
     "attachments": []
   },
   {
@@ -34937,8 +34937,8 @@
     "working_address": "70702S01, Ferryhill One Point Hub, Ferryhill, Durham, DL17 8AN",
     "city": "Durham",
     "postcode": "DL17 8AN",
-    "start_date": "2026-09-28",
-    "end_date": "2026-12-20",
+    "start_date": "2026-12-30",
+    "end_date": "2027-03-23",
     "pay_from": "32.73",
     "pay_to": "32.73",
     "pay_type": "per hour",
@@ -34949,7 +34949,7 @@
     "description_origin": "portal",
     "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
     "accepted_at": "2026-07-17T15:18:05.012Z",
-    "scraped_at": "2026-09-15T22:20:41.774Z",
+    "scraped_at": "2026-12-30T14:41:32.767Z",
     "attachments": []
   },
   {
