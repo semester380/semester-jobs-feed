@@ -45190,8 +45190,8 @@
     "working_address": "70000S01, Durham County Council, Green Lane, Spennymoor, Durham, DL16 6JQ",
     "city": "Spennymoor",
     "postcode": "DL16 6JQ",
-    "start_date": "2026-09-28",
-    "end_date": "2026-12-20",
+    "start_date": "2026-12-30",
+    "end_date": "2027-03-23",
     "pay_from": "35.45",
     "pay_to": "35.45",
     "pay_type": "per hour",
@@ -45202,7 +45202,7 @@
     "description_origin": "portal",
     "detail_url": "https://uk.comensura.net/cnet5/Suppliers/Orders#Pending%20Acceptance",
     "accepted_at": "2026-06-05T19:38:26.070Z",
-    "scraped_at": "2026-09-15T22:29:51.896Z",
+    "scraped_at": "2026-12-30T14:34:54.528Z",
     "attachments": []
   },
   {
